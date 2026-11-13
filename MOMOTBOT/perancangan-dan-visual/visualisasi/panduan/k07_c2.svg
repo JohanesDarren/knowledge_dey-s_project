@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" font-family="'Segoe UI', Arial, sans-serif">
+<rect width="900" height="300" fill="#ffffff"/>
+<rect x="1" y="1" width="898" height="298" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+<line x1="213.0" y1="147.0" x2="213.0" y2="215.0" stroke="#a1a1aa" stroke-width="3"/>
+<line x1="241.0" y1="147.0" x2="241.0" y2="193.0" stroke="#a1a1aa" stroke-width="3"/>
+<rect x="195.0" y="55.0" width="64" height="94" rx="10" fill="#1e3a8a" stroke="#0b1a4a" stroke-width="2"/>
+<rect x="237.0" y="55.0" width="18" height="94" fill="#cbd5e1"/>
+<text x="246.0" y="85.0" font-size="15" fill="#1e3a8a" text-anchor="middle" font-weight="700" >−</text>
+<text x="246.0" y="111.0" font-size="15" fill="#1e3a8a" text-anchor="middle" font-weight="700" >−</text>
+<text x="246.0" y="137.0" font-size="15" fill="#1e3a8a" text-anchor="middle" font-weight="700" >−</text>
+<text x="215.0" y="99.0" font-size="11" fill="#dbeafe" text-anchor="middle" font-weight="700" >100</text>
+<text x="215.0" y="113.0" font-size="11" fill="#dbeafe" text-anchor="middle" font-weight="700" >µF</text>
+<text x="201.0" y="233.0" font-size="11.5" fill="#111827" text-anchor="start" font-weight="700" >+ panjang</text>
+<text x="249.0" y="209.0" font-size="11.5" fill="#111827" text-anchor="start" font-weight="700" >− pendek</text>
+<rect x="470" y="34" width="46" height="32" rx="8" fill="#111827"/>
+<text x="479.0" y="57.0" font-size="18" fill="#fff" text-anchor="start" font-weight="800" >C2</text>
+<text x="470.0" y="98.0" font-size="21" fill="#111827" text-anchor="start" font-weight="700" >Elco 100 µF 16 V</text>
+<text x="470.0" y="124.0" font-size="15" fill="#2563eb" text-anchor="start" font-weight="600" >Cadangan arus untuk amplifier</text>
+<text x="470.0" y="160.0" font-size="14" fill="#6b7280" text-anchor="start" font-weight="700" >Cara mengenali:</text>
+<text x="470.0" y="186.0" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="400" >• Tabung kecil, tulisan 100µF 16V</text>
+<text x="470.0" y="211.0" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="400" >• Sisi bergaris dengan tanda − = kaki NEGATIF</text>
+<text x="470.0" y="236.0" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="400" >• Kaki PANJANG = POSITIF (+)</text>
+<text x="470.0" y="261.0" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="400" >• PUNYA polaritas: jangan terbalik!</text>
+</svg>

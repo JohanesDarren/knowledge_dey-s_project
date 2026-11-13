@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" font-family="'Segoe UI', Arial, sans-serif">
+<rect width="900" height="300" fill="#ffffff"/>
+<rect x="1" y="1" width="898" height="298" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+<rect x="155.0" y="110.0" width="180" height="100" rx="8" fill="#0f766e" stroke="#134e4a" stroke-width="2"/>
+<rect x="141.0" y="140.0" width="34" height="40" rx="7" fill="#a3a3a3" stroke="#525252" stroke-width="2"/>
+<text x="158.0" y="200.0" font-size="10.5" fill="#ccfbf1" text-anchor="middle" font-weight="400" >USB-C</text>
+<rect x="221.0" y="144.0" width="34" height="34" rx="3" fill="#111827"/>
+<text x="238.0" y="194.0" font-size="11" fill="#ccfbf1" text-anchor="middle" font-weight="700" >IP2312</text>
+<circle cx="205.0" cy="128.0" r="4" fill="#f87171"/><circle cx="219.0" cy="128.0" r="4" fill="#60a5fa"/>
+<text x="245.0" y="132.0" font-size="10" fill="#ccfbf1" text-anchor="start" font-weight="400" >LED</text>
+<rect x="301.0" y="132.0" width="26" height="20" rx="3" fill="#e0b12a" stroke="#8a5a00"/>
+<text x="295.0" y="147.0" font-size="13" fill="#fff" text-anchor="end" font-weight="700" >B+</text>
+<rect x="301.0" y="170.0" width="26" height="20" rx="3" fill="#e0b12a" stroke="#8a5a00"/>
+<text x="295.0" y="185.0" font-size="13" fill="#fff" text-anchor="end" font-weight="700" >B−</text>
+<rect x="470" y="34" width="46" height="32" rx="8" fill="#111827"/>
+<text x="479.0" y="57.0" font-size="18" fill="#fff" text-anchor="start" font-weight="800" >U2</text>
+<text x="470.0" y="98.0" font-size="21" fill="#111827" text-anchor="start" font-weight="700" >Modul pengisi IP2312</text>
+<text x="470.0" y="124.0" font-size="15" fill="#2563eb" text-anchor="start" font-weight="600" >Mengisi baterai dari USB-C</text>
+<text x="470.0" y="160.0" font-size="14" fill="#6b7280" text-anchor="start" font-weight="700" >Cara mengenali:</text>
+<text x="470.0" y="186.0" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="400" >• Modul kecil dengan USB-C sendiri</text>
+<text x="470.0" y="211.0" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="400" >• Chip IP2312 + LED indikator</text>
+<text x="470.0" y="236.0" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="400" >• Pad B+ dan B− untuk baterai</text>
+<text x="470.0" y="261.0" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="400" >• Pilih tegangan penuh 4,2 V</text>
+</svg>

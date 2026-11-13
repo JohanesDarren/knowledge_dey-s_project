@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visualisasi Pengkabelan Momot</title>
+<style>
+  :root { --bg:#f8fafc; --card:#fff; --ink:#111827; --mute:#4b5563; --line:#e5e7eb; --acc:#2563eb; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 "Segoe UI", Arial, sans-serif; }
+  header { background:#111827; color:#fff; padding:28px 16px; }
+  header div, main { max-width:1200px; margin:0 auto; }
+  header h1 { margin:0 0 6px; font-size:28px; }
+  header p { margin:0; color:#cbd5e1; }
+  nav { position:sticky; top:0; z-index:5; background:#fff; border-bottom:1px solid var(--line); overflow-x:auto; white-space:nowrap; padding:10px 16px; }
+  nav a { display:inline-block; margin-right:14px; color:var(--acc); text-decoration:none; font-weight:600; font-size:14px; }
+  main { padding:16px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px; margin:20px 0; }
+  h2 { margin:0 0 6px; font-size:22px; }
+  .note { color:var(--mute); margin:0 0 14px; }
+  .img { display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+  .img img { width:100%; height:auto; display:block; }
+  .hint { font-size:13px; color:var(--mute); margin-top:6px; }
+  .warn { background:#fef2f2; border:1px solid #fecaca; color:#7f1d1d; border-radius:8px; padding:10px 14px; margin:12px 0; }
+  ol.steps li { margin:4px 0; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:14px; }
+  .net { border:1px solid var(--line); border-radius:10px; padding:10px 14px; border-left:8px solid var(--c); }
+  .net h3 { margin:0 0 6px; font-size:16px; }
+  .net label { display:flex; gap:8px; align-items:flex-start; font-size:14.5px; padding:3px 0; cursor:pointer; }
+  .net input { margin-top:4px; width:16px; height:16px; }
+  .net label:has(input:checked) span { text-decoration:line-through; color:#9ca3af; }
+  .bar { display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin-bottom:12px; }
+  .bar button { border:1px solid var(--line); background:#fff; border-radius:8px; padding:6px 12px; cursor:pointer; font:inherit; font-size:14px; }
+  #prog { font-weight:700; }
+  table { border-collapse:collapse; width:100%; font-size:14.5px; }
+  td, th { border-bottom:1px solid var(--line); padding:6px 8px; text-align:left; }
+  @media print { nav, .bar button { display:none; } section { break-inside:avoid; } }
+</style>
+</head>
+<body>
+<header><div>
+  <h1>Momot: pengkabelan XIAO ESP32S3</h1>
+  <p>Visualisasi dari PERANCANGAN_XIAO.md: setiap komponen, setiap kaki, ke mana disambung. Klik gambar untuk membuka versi SVG (bisa di-zoom tanpa pecah).</p>
+</div></header>
+<nav>
+  <a href="#s1">1 Pinout XIAO</a><a href="#s2">2 Daya</a><a href="#s3">3 Layar</a><a href="#s4">4 Audio</a>
+  <a href="#s5">5 MPU</a><a href="#s6">6 Papan P1</a><a href="#s0">Peta lengkap</a><a href="#cek">Checklist</a>
+</nav>
+<main>
+  <div class="warn"><b>Aturan utama:</b> baterai BT1 disambung <b>paling akhir</b>. Pin 5V XIAO <b>tidak</b> disambung. C2 (elco) punya polaritas: kaki panjang = +. Rakit per tahap sesuai bagian 8 dokumen, lalu tes dulu sebelum lanjut.</div>
+
+  <section id="s1"><h2>1 · U1 XIAO ESP32S3: pinout dan tujuan tiap kaki</h2>
+    <p class="note">Dilihat dari atas dengan USB-C di atas. Di bawah: pad BAT+ / BAT− di sisi bawah board.</p>
+    <a class="img" href="visualisasi/01_pinout_xiao.svg" target="_blank"><img src="visualisasi/01_pinout_xiao.png" alt="Pinout XIAO ESP32S3"></a></section>
+
+  <section id="s2"><h2>2 · Daya: baterai, IP2312, saklar, pembagi tegangan (Tahap 5)</h2>
+    <p class="note">BT1 selalu tersambung ke IP2312, jadi baterai tetap bisa diisi saat saklar OFF. Kaki tengah SW1 = VBAT.</p>
+    <a class="img" href="visualisasi/02_daya_baterai.svg" target="_blank"><img src="visualisasi/02_daya_baterai.png" alt="Diagram daya"></a></section>
+
+  <section id="s3"><h2>3 · M1 Layar GC9A01 (Tahap 1)</h2>
+    <a class="img" href="visualisasi/03_layar_M1.svg" target="_blank"><img src="visualisasi/03_layar_M1.png" alt="Pengkabelan layar"></a>
+    <p class="hint">Hasil yang benar: layar merah, hijau, biru, lalu teks "MOMOT" dan penghitung yang naik.</p></section>
+
+  <section id="s4"><h2>4 · M2 Mic + M3 Amplifier + LS1 Speaker (Tahap 2–3)</h2>
+    <p class="note">Garis biru (BCLK) dan cyan (WS) masing-masing menuju <b>dua</b> modul. Di Tahap 3 VIN M3 <b>sementara</b> ke rel 3V3, lalu dipindah ke rel VBAT di Tahap 5.</p>
+    <a class="img" href="visualisasi/04_audio_M2_M3.svg" target="_blank"><img src="visualisasi/04_audio_M2_M3.png" alt="Pengkabelan audio"></a>
+    <p class="hint">Terminal speaker jangan disambung ke GND.</p></section>
+
+  <section id="s5"><h2>5 · M4 MPU-6050 (Tahap 4)</h2>
+    <a class="img" href="visualisasi/05_mpu_M4.svg" target="_blank"><img src="visualisasi/05_mpu_M4.png" alt="Pengkabelan MPU-6050"></a>
+    <p class="hint">Hasil yang benar: Serial menampilkan <code>MPU-6050: ADA</code>.</p></section>
+
+  <section id="s6"><h2>6 · P1 Papan bantu: letak rel, R1/R2/C1, dan lubang kabel</h2>
+    <p class="note">Nomor di lubang cocok dengan daftar di kanan gambar. Rel dibuat dari kawat timah di sisi bawah.</p>
+    <a class="img" href="visualisasi/06_papan_P1.svg" target="_blank"><img src="visualisasi/06_papan_P1.png" alt="Tata letak papan P1"></a></section>
+
+  <section id="s0"><h2>Peta lengkap: semua komponen dalam satu gambar</h2>
+    <p class="note">Untuk mengecek ulang setelah selesai. Ikuti satu warna dari ujung ke ujung: semua titik bulat pada garis yang sama harus tersambung.</p>
+    <a class="img" href="visualisasi/00_peta_lengkap.svg" target="_blank"><img src="visualisasi/00_peta_lengkap.png" alt="Peta lengkap pengkabelan"></a></section>
+
+  <section id="cek"><h2>Checklist sambungan per titik (net)</h2>
+    <div class="bar"><span id="prog">0 / 0</span><button id="reset">Hapus semua centang</button><button onclick="window.print()">Cetak</button></div>
+    <p class="note">Centang setiap kabel yang sudah disolder dan dicek bunyi dengan multimeter. Centang tersimpan di browser ini saja.</p>
+    <div class="grid" id="grid"></div>
+    <h3 style="margin-top:20px">Kaki yang TIDAK disambung</h3>
+    <p>SW1 kaki 3 · U1 pin 5V · U2 OUT+/OUT− · M3 GAIN · M3 SD · M4 XDA · M4 XCL · M4 AD0 · M4 INT</p>
+    <h3>Cek multimeter sebelum baterai dipasang (tidak boleh berbunyi)</h3>
+    <table><tr><th>Ukur</th><th>Hasil yang benar</th></tr>
+      <tr><td>Rel VBAT ↔ rel GND</td><td>tidak berbunyi</td></tr>
+      <tr><td>Rel 3V3 ↔ rel GND</td><td>tidak berbunyi</td></tr>
+      <tr><td>U2 B+ ↔ U2 B−</td><td>tidak berbunyi</td></tr>
+      <tr><td>Pad BAT+ ↔ BAT− XIAO</td><td>tidak berbunyi</td></tr></table>
+  </section>
+</main>
+<script>
+const NETS = [
+ ['BAT_MENTAH','#9f1239',['BT1 + (merah) → U2 B+','U2 B+ → SW1 kaki 1']],
+ ['VBAT','#ef4444',['SW1 kaki 2 (tengah) → rel VBAT','U1 pad BAT+ → rel VBAT','M3 VIN → rel VBAT','C2 + → kaki VIN M3','R1 kaki 1 → rel VBAT']],
+ ['GND','#1f2937',['BT1 − (hitam) → U2 B−','U2 B− → rel GND','U1 pad BAT− → rel GND','U1 pin GND → rel GND','R2 kaki 2 → rel GND','C1 kaki 2 → rel GND','C2 − → kaki GND M3','M1 GND → rel GND','M2 GND → rel GND','M2 L/R → rel GND','M3 GND → rel GND','M4 GND → rel GND']],
+ ['3V3','#f97316',['U1 pin 3V3 → rel 3V3','M1 VCC → rel 3V3','M1 RST → rel 3V3','M1 BL → rel 3V3 (kalau ada)','M2 VDD → rel 3V3','M4 VCC → rel 3V3']],
+ ['BAT_ADC','#9333ea',['R1 kaki 2 → titik ADC','R2 kaki 1 → titik ADC','C1 kaki 1 → titik ADC','Titik ADC → U1 D0']],
+ ['I2S_BCLK','#2563eb',['U1 D1 → M2 SCK','M2 SCK → M3 BCLK']],
+ ['I2S_WS','#0891b2',['U1 D2 → M2 WS','M2 WS → M3 LRC']],
+ ['MIC_DATA','#16a34a',['U1 D3 → M2 SD']],
+ ['AMP_DATA','#65a30d',['U1 D9 → M3 DIN']],
+ ['I2C_SDA','#db2777',['U1 D4 → M4 SDA']],
+ ['I2C_SCL','#7c3aed',['U1 D5 → M4 SCL']],
+ ['LCD_DC','#b45309',['U1 D6 → M1 DC']],
+ ['LCD_CS','#0d9488',['U1 D7 → M1 CS']],
+ ['LCD_CLK','#4f46e5',['U1 D8 → M1 SCL']],
+ ['LCD_DATA','#c2410c',['U1 D10 → M1 SDA']],
+ ['SPEAKER+','#dc2626',['M3 terminal + → LS1 +']],
+ ['SPEAKER−','#6b7280',['M3 terminal − → LS1 −']],
+];
+const KEY='momot-xiao-cek';
+let st={}; try { st=JSON.parse(localStorage.getItem(KEY)||'{}'); } catch(e) {}
+const grid=document.getElementById('grid');
+let total=0;
+NETS.forEach(([n,c,items])=>{
+  const d=document.createElement('div'); d.className='net'; d.style.setProperty('--c',c);
+  d.innerHTML='<h3 style="color:'+c+'">'+n+'</h3>';
+  items.forEach((t,i)=>{ total++; const id=n+'|'+i;
+    const l=document.createElement('label');
+    l.innerHTML='<input type="checkbox"><span></span>'; l.querySelector('span').textContent=t;
+    const cb=l.querySelector('input'); cb.checked=!!st[id];
+    cb.addEventListener('change',()=>{ st[id]=cb.checked; save(); upd(); });
+    d.appendChild(l); });
+  grid.appendChild(d);
+});
+function save(){ try { localStorage.setItem(KEY,JSON.stringify(st)); } catch(e) {} }
+function upd(){ document.getElementById('prog').textContent=Object.values(st).filter(Boolean).length+' / '+total+' sambungan selesai'; }
+document.getElementById('reset').onclick=()=>{ st={}; save(); grid.querySelectorAll('input').forEach(x=>x.checked=false); upd(); };
+upd();
+</script>
+</body>
+</html>

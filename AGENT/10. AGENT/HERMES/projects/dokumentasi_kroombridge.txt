@@ -1,0 +1,172 @@
+# Dokumentasi Analisis Sistem & Arsitektur KroomBridge API Gateway Console
+
+## 1. Ringkasan Eksekutif & Deskripsi Sistem
+**KroomBridge** adalah platform *Unified API Gateway* dan *Management Console* berkinerja tinggi yang dirancang untuk mengelola, mengamankan, serta mendistribusikan lalu lintas pemanggilan model *Artificial Intelligence* (AI). 
+
+Sistem ini bertindak sebagai perantara (*middleware/gateway*) tunggal yang menghubungkan aplikasi klien (*downstream*) dengan infrastruktur penyedia model AI (*upstream*), baik yang berjalan di server lokal (*On-Premise*) maupun penyedia AI berbasis *cloud*.
+
+### Spesifikasi Kunci Sistem
+* **Nama Platform**: KroomBridge API Gateway Console
+* **Versi Engine**: v1.0.0 (Stable Cloud Infrastructure)
+* **Standar Protokol**: 100% Compatible dengan OpenAI REST API Standard
+* **Status Operational**: Active / Stable
+* **Unified Single Endpoint**: `https://kroombridge.kii.lat/v1`
+
+---
+
+## 2. Sistem Autentikasi & Alur Login (Single-Role Administration)
+
+Aplikasi KroomBridge dirancang khusus untuk manajemen terpusat dengan skema **Single Role: Administrator**. Tidak ada fitur pendaftaran publik (*Public Register*) untuk menjaga keamanan tingkat tinggi infrastruktur gateway.
+
+### A. Fitur & Antarmuka Login
+* **URL Akses Dashboard**: `https://kroombridge.kii.lat/login` (atau pengalihan otomatis jika belum terautentikasi)
+* **Mekanisme Login**:
+  1. Administrative Email Input
+  2. Password Authentication
+  3. JSON Web Token (JWT) Session Token Generation
+* **Role Distinction**:
+  * **Administrator (Single Role)**: Memiliki hak akses penuh untuk membaca, mengubah, menambah, serta menghapus seluruh konfigurasi di gateway (Client Management, Package, Models, Security, Logs, dan System Settings).
+* **Sign Out**: Tersedia tombol `Sign Out Account` pada bilah navigasi kiri bawah untuk mengakhiri sesi JWT secara aman.
+
+---
+
+## 3. Rincian Fitur & Analisis Modul Layanan
+
+### 3.1. Dashboard (Monitoring & Health Check)
+Menu utama untuk pemantauan performa infrastruktur, metrik lalu lintas, serta status *health check* dari seluruh simpul (*nodes*) gateway.
+
+* **Unified API Gateway Pipeline**:
+  1. **Clients / Devs**: Lingkungan *Sandbox* & *Production*.
+  2. **API Gateway Core Security**: API Key Authentication, Rate Limiter, Security Shield, & Response Cache.
+  3. **Upstream Services**: Chat AI, Models AI, Embeddings.
+* **Real-time Performance Metrics**:
+  * Total Responses, Average Latency (ms), Error Rates (4XX/5XX), Requests/Minute.
+* **Infrastructure Hardware Load Monitoring**:
+  * **PC Putih Node** (Intel Core i7-8700 CPU @ 3.20GHz - 12 Cores): Monitoring CPU Load, RAM Usage, Disk Capacity, dan Uptime.
+  * **PC Hitam Node** (AMD Ryzen 5 5600G with Radeon Graphics - 12 Cores): Monitoring CPU Load, RAM Usage, Disk Capacity, dan Uptime.
+* **Active Endpoint Monitoring**:
+  * Indikator status kesehatan (*Healthy* vs *Degraded*), latensi rata-rata, dan total volume trafik 24 jam per rute.
+* **Activity & Anomaly Logs**:
+  * Pemantauan riwayat log HTTP status real-time (e.g., `200 OK`, `401 Unauthorized`).
+
+---
+
+### 3.2. Clients & Access (User & Key Management)
+Modul untuk mengelola identitas klien/pengguna aplikasi pihak ketiga yang terhubung ke KroomBridge.
+
+* **Fungsi Utama**:
+  * **+ Tambah Klien**: Pendaftaran entitas klien baru ke sistem.
+  * **Sync Users**: Sinkronisasi data entitas pengguna.
+  * **Detail & Key Inspection**: Opsi `Lihat` untuk manajemen kredensial *API Key* (`sk_...`), batasan saldo, dan penyesuaian paket.
+* **Atribut Data Pengguna**:
+  * `Nama Klien`, `User ID`, `Package Tier` (`FREE`, `STARTER`, `ENTERPRISE`), `Status` (`Aktif`/`Inaktif`), `Nominal Limit (Rp)`, dan `Token Limit`.
+
+---
+
+### 3.3. API Packages (Tiering & Rate Limiting)
+Modul konfigurasi paket berlangganan untuk mengontrol kapasitas pemanggilan API.
+
+* **Atribut Paket**:
+  * `Package ID`, `Harga/Bulan`, `Rate Limit (Requests/Minute)`, `Overage Action` (Auto-Cutoff), `Allowed Models` (`*` All Models).
+* **Daftar Package Tier Default**:
+  1. **Free** (`pkg_free`): Gratis | 30 req/min | Saldo Awal Rp 5.000 (250K Token)
+  2. **Starter** (`pkg_starter`): Rp 35.000/bln | 60 req/min | Limit Rp 35.000 (1.8M Token)
+  3. **Basic** (`pkg_basic`): Rp 65.000/bln | 100 req/min
+  4. **Pro** (`pkg_pro`): Rp 125.000/bln | 150 req/min
+  5. **Business** (`pkg_business`): Rp 300.000/bln | 300 req/min
+  6. **Enterprise** (`pkg_enterprise`): Rp 600.000/bln | 500 req/min | Limit Rp 600.000 (30M Token)
+
+---
+
+### 3.4. Model AI (AI Registry & Smart Router)
+Modul katalog terpusat untuk memetakan nama model AI lokal maupun cloud ke *display name* (alias) serta penyesuaian bobot konsumsi token.
+
+* **Fitur Utama**:
+  * **Sinkronkan Semua**: Pembaruan otomatis daftar model dari *upstream engine*.
+  * **Display Name / Model Alias**: Translasi nama model agar klien dapat memanggil model kompleks dengan nama sederhana (misal: "Claude 3.5 Sonnet").
+  * **Token Multiplier**: Pengaturan faktor pengali kuota (misal: `0.75x`, `0.8x`, `1.0x`, `1.2x`).
+* **Kategori Provider Upstream**:
+  * `LMSTUDIO` (Local Host Node)
+  * `OLLAMA-LOCAL` (Local Host Node)
+  * `OPENCODE FREE` (Upstream Gateway)
+
+---
+
+### 3.5. Security (Access Control & Threat Detection)
+Modul lapisan pertahanan jaringan (*Network Security Shield*).
+
+* **Penyaringan IP (IP Filtering)**:
+  * **Allowlist**: Membatasi akses API khusus untuk daftar IP/Subnet CIDR tepercaya.
+  * **Denylist**: Pemblokiran mutlak untuk alamat IP nakal, bot, atau IP pencoba peretasan.
+* **Deteksi Ancaman (Threat Detection)**: Pemantauan pola *DDoS*, *Brute-Force*, dan manipulasi header secara otomatis.
+
+---
+
+### 3.6. API Tester (Interactive Debugger)
+Modul *Client HTTP* terintegrasi (*Built-in Postman Alternative*) untuk melakukan simulasi dan validasi panggilan API secara instan dari dashboard.
+
+* **Fitur Request Builder**:
+  * HTTP Method Selection (`GET`, `POST`, `PUT`, `DELETE`, `PATCH`, `OPTIONS`).
+  * Endpoint URL Bar & Execution Controls.
+  * Authentication Handler (Support 13+ skema autentikasi, mengutamakan `Bearer Token`).
+  * Params, Custom Headers, Payload Body (JSON), Script Execution, & Settings.
+* **Response Inspector**:
+  * Body Viewer (JSON Pretty Print / Raw), Preview Render, Headers Inspector, Cookies Inspector, dan Request History Logs.
+
+---
+
+### 3.7. API Docs (Integration Guide & Standards)
+Pusat dokumentasi dan standar integrasi teknis untuk pengembang.
+
+* **Smart Routing Engine**:
+  * Pengembang cukup menggunakan **satu Base URL** (`https://kroombridge.kii.lat/v1`) dan **satu API Key**. Gateway akan secara otomatis mengarahkan lalu lintas ke model lokal (`9r.kii.lat`) atau cloud (`kroma.kroombox.com`).
+* **OpenAI Standard Compatibility**:
+  * Menyediakan contoh integrasi siap pakai untuk cURL, Postman, dan Python OpenAI SDK.
+* **Third-Party Client UI Support**:
+  * Dukungan integrasi langsung ke aplikasi *Chat UI* populer seperti SillyTavern, Open WebUI, AnythingLLM, Jan, Chatbox, NextChat, Dify, dan LMStudio.
+
+---
+
+### 3.8. Settings (Database Maintenance & Admin Access)
+Modul pemeliharaan tingkat lanjut dan pengaturan jadwal otomatisasi sistem.
+
+* **Utilitas Basis Data**:
+  * **Bersihkan Log Gateway**: Hapus riwayat *Request & Error* dari MySQL database.
+  * **Reset Kuota Secara Paksa**: Setel ulang saldo dan konsumsi token seluruh klien menjadi 0 secara instan.
+  * **Jadwal Auto-Reset Kuota**: Mode otomatisasi reset kuota (`Awal Bulan`, `Tahunan`, `Tanggal Pembelian`).
+* **Akses & Administrator**:
+  * Fitur `+ Tambah Admin` untuk mengelola staf administrator baru yang diizinkan mengelola KroomBridge Console.
+
+---
+
+## 4. Arsitektur Alur Data & Komunikasi System (Sequence Flow)
+[ Client Application ]
+│
+│ 1. HTTP POST Request (Bearer API Key + Model Payload)
+▼
+[ KroomBridge API Gateway (v1) ]
+│
+├─► [ 2a. Security Check ] ────► Check Denylist/Allowlist IP
+├─► [ 2b. Auth Check ] ────────► Validate API Key & Active User Status
+├─► [ 2c. Rate Limiter ] ──────► Check Package Limits (Req/Min)
+└─► [ 2d. Quota Check ] ───────► Verify Token/Nominal Balance
+│
+│ 3. Smart Routing Decision
+├──────────────────────────────────────────┐
+▼                                          ▼
+[ Upstream Local Node ]                 [ Upstream Cloud Node ]
+(9r.kii.lat / LMStudio / Ollama)        (Kroma AI Infrastructure)
+│                                          │
+└────────────────────┬─────────────────────┘
+│ 4. AI Completion Response
+▼
+[ KroomBridge API Gateway ]
+│
+├─► Deduct User Quota (Token x Multiplier)
+├─► Log Activity to MySQL
+│
+▼
+[ Return JSON Response ]
+
+---
+*Dokumentasi ini dibuat secara otomatis berdasarkan hasil analisis mendalam terhadap KroomBridge API Gateway Console.*

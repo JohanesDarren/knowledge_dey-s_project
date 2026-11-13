@@ -1,0 +1,237 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,900;1,400;1,600;1,900&family=Inter:wght@300;400;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0A192F;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #87CEEB;
+  --color-on-primary-container: #0A192F;
+  --color-primary-fixed: #87CEEB;
+  --color-primary-fixed-dim: #5CB8E6;
+  --color-on-primary-fixed: #0A192F;
+  --color-on-primary-fixed-variant: #0A192F;
+  
+  --color-secondary: #87CEEB;
+  --color-on-secondary: #0A192F;
+  --color-secondary-container: #87CEEB;
+  --color-on-secondary-container: #0A192F;
+  --color-secondary-fixed: #87CEEB;
+  --color-secondary-fixed-dim: #5CB8E6;
+  --color-on-secondary-fixed: #0A192F;
+  --color-on-secondary-fixed-variant: #0A192F;
+  
+  --color-tertiary: #0A192F;
+  --color-on-tertiary: #FFFFFF;
+  --color-tertiary-container: #0A192F;
+  --color-on-tertiary-container: #FFFFFF;
+  --color-tertiary-fixed: #0A192F;
+  --color-tertiary-fixed-dim: #003366;
+  --color-on-tertiary-fixed: #FFFFFF;
+  --color-on-tertiary-fixed-variant: #FFFFFF;
+
+  --color-surface: #F2F0EB;
+  --color-on-surface: #0A192F;
+  --color-surface-variant: #E5E2DA;
+  --color-on-surface-variant: #4A4A4A;
+  --color-inverse-surface: #0A192F;
+  --color-inverse-on-surface: #F2F0EB;
+  --color-inverse-primary: #87CEEB;
+  
+  --color-surface-bright: #FBF8F1;
+  --color-surface-dim: #E1DECD;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #F6F4EF;
+  --color-surface-container: #F2F0EB;
+  --color-surface-container-high: #EAE8E2;
+  --color-surface-container-highest: #E5E2DA;
+  --color-surface-tint: #0A192F;
+  
+  --color-outline: #0A192F;
+  --color-outline-variant: rgba(10, 25, 47, 0.15);
+  --color-light-blue-accent: #E5E2DA; /* Map to paper variant */
+  --color-glass-border: rgba(10, 25, 47, 0.1);
+
+  --font-headline-lg: "Playfair Display", serif;
+  --font-body-lg: "Inter", sans-serif;
+  --font-display-xl-mobile: "Playfair Display", serif;
+  --font-label-md: "Inter", sans-serif;
+  --font-headline-md: "Playfair Display", serif;
+  --font-display-xl: "Playfair Display", serif;
+  --font-body-md: "Inter", sans-serif;
+  --font-script: "Playfair Display", serif;
+
+  --spacing-base-unit: 8px;
+  --spacing-stack-md: 32px;
+  --spacing-container-max: 1440px;
+  --spacing-stack-sm: 16px;
+  --spacing-section-gap: 120px;
+  --spacing-gutter: 24px;
+
+  --text-headline-lg: 32px;
+  --text-body-lg: 14px;
+  --text-display-xl-mobile: 36px;
+  --text-label-md: 10px; /* Micro label size */
+  --text-headline-md: 24px;
+  --text-display-xl: 48px;
+  --text-body-md: 14px;
+  --text-mega: 120px;
+}
+
+body, html, #root {
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.bg-grid {
+    background-image: 
+        linear-gradient(rgba(10, 25, 47, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(10, 25, 47, 0.05) 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+.glass-panel {
+    background-color: #FFFFFF;
+    border: 1px solid var(--color-outline-variant);
+    border-radius: 0 !important;
+}
+
+.dark-glass {
+    background-color: var(--color-on-surface);
+    border: 1px solid var(--color-outline-variant);
+    border-radius: 0 !important;
+}
+
+.paper-edge {
+    background-color: #FFFFFF;
+    box-shadow: none;
+    border: 1px solid var(--color-outline-variant);
+    border-radius: 0 !important;
+}
+
+.rotated-card-1 { transform: none; }
+.rotated-card-2 { transform: none; }
+.rotated-card-3 { transform: none; }
+
+.script-font {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+}
+
+.blob-1, .blob-2 {
+    display: none;
+}
+
+/* Mapping generic tags to editorial theme */
+.rounded, .rounded-sm, .rounded-md, .rounded-lg, .rounded-xl, .rounded-2xl, .rounded-3xl, .rounded-full {
+    border-radius: 0 !important;
+}
+
+.shadow-lg, .shadow-xl, .shadow-2xl, .shadow-sm, .shadow {
+    box-shadow: none !important;
+}
+
+.font-label-md {
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-weight: 600;
+    opacity: 0.7;
+}
+
+.text-mega {
+    font-size: clamp(40px, 12vw, 120px) !important;
+    line-height: 0.85 !important;
+    letter-spacing: -0.05em !important;
+}
+
+.material-symbols-outlined {
+    font-weight: 300 !important;
+}
+
+.text-primary {
+    color: var(--color-on-surface);
+}
+
+.text-secondary {
+    color: var(--color-secondary);
+}
+
+.text-tertiary {
+    color: var(--color-tertiary);
+}
+
+.text-primary-fixed {
+    color: var(--color-outline);
+}
+
+.bg-primary {
+    background-color: var(--color-on-surface);
+}
+
+.text-on-primary {
+    color: var(--color-surface);
+}
+
+.text-secondary-fixed, .text-tertiary-fixed-dim, .text-primary-fixed-dim {
+    color: var(--color-on-surface-variant);
+}
+
+.bg-secondary {
+    background-color: var(--color-secondary) !important;
+    color: var(--color-on-secondary) !important;
+}
+
+.bg-tertiary-container {
+    background-color: var(--color-tertiary) !important;
+    color: var(--color-on-tertiary) !important;
+}
+
+.bg-inverse-surface {
+    background-color: var(--color-on-surface) !important;
+    color: var(--color-surface) !important;
+}
+
+.text-surface {
+    color: var(--color-surface) !important;
+}
+
+.border-primary {
+    border-color: var(--color-outline-variant) !important;
+}
+
+.bg-surface\/50, .backdrop-blur-sm, .backdrop-blur-xl {
+    backdrop-filter: none !important;
+    background-color: transparent !important;
+}
+
+.blur-3xl {
+    display: none !important;
+}
+
+.opacity-80 {
+    opacity: 0.8;
+}
+
+.hover\:-translate-y-2:hover {
+    transform: none !important;
+}
+
+h1, h2, h3, h4 {
+    color: var(--color-on-surface) !important;
+}
+
+.absolute.top-0.right-0.w-32.h-32.bg-primary\\/20.rounded-bl-full.-z-10.group-hover\\:scale-110.transition-transform {
+   display: none;
+}
+.absolute.top-0.right-0.w-32.h-32.bg-secondary\\/20.rounded-bl-full.-z-10.group-hover\\:scale-110.transition-transform {
+   display: none;
+}
+.absolute.top-0.right-0.w-32.h-32.bg-tertiary-container\\/30.rounded-bl-full.-z-10.group-hover\\:scale-110.transition-transform {
+   display: none;
+}
+
+.text-surface\\/20 {
+    color: var(--color-outline-variant) !important;
+}

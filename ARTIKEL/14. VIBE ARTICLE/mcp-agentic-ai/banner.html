@@ -1,0 +1,193 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+html,body{margin:0;padding:0;background:#05070f;}
+svg{display:block}
+</style></head>
+<body>
+<svg width="2400" height="1340" viewBox="0 0 2400 1340" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="48%" r="75%">
+      <stop offset="0" stop-color="#16244a"/>
+      <stop offset="0.55" stop-color="#0a1128"/>
+      <stop offset="1" stop-color="#03050c"/>
+    </radialGradient>
+    <radialGradient id="agentGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffd27a" stop-opacity="0.95"/>
+      <stop offset="0.35" stop-color="#ff8a3d" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ff5a2b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hubGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7fe6ff" stop-opacity="0.9"/>
+      <stop offset="0.4" stop-color="#2aa8ff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#1a5cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nodeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#b48cff" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#6a3dff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beamL" x1="0" x2="1">
+      <stop offset="0" stop-color="#ffb35c"/>
+      <stop offset="1" stop-color="#5fd4ff"/>
+    </linearGradient>
+    <linearGradient id="beamR" x1="0" x2="1">
+      <stop offset="0" stop-color="#5fd4ff"/>
+      <stop offset="1" stop-color="#b48cff"/>
+    </linearGradient>
+    <filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="blur3"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#3b5aa8" stroke-opacity="0.12" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="2400" height="1340" fill="url(#bg)"/>
+  <rect width="2400" height="1340" fill="url(#grid)"/>
+
+  <!-- dust / stars -->
+  <g id="stars" fill="#cfe3ff"></g>
+
+  <!-- ===== beams agent -> hub ===== -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M610 670 C 820 600, 960 620, 1200 670" stroke="url(#beamL)" stroke-width="14" opacity="0.35" filter="url(#blur8)"/>
+    <path d="M610 670 C 820 600, 960 620, 1200 670" stroke="url(#beamL)" stroke-width="3"/>
+    <path d="M610 690 C 820 760, 960 740, 1200 690" stroke="url(#beamL)" stroke-width="14" opacity="0.3" filter="url(#blur8)"/>
+    <path d="M610 690 C 820 760, 960 740, 1200 690" stroke="url(#beamL)" stroke-width="2.5" stroke-dasharray="10 14"/>
+  </g>
+
+  <!-- ===== beams hub -> servers ===== -->
+  <g id="spokes" fill="none" stroke-linecap="round"></g>
+
+  <!-- ===== AGENT core (left) ===== -->
+  <g transform="translate(470,680)">
+    <circle r="330" fill="url(#agentGlow)" opacity="0.55"/>
+    <circle r="200" fill="none" stroke="#ffb35c" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="4 10"/>
+    <circle r="160" fill="none" stroke="#ffcf8a" stroke-opacity="0.45" stroke-width="2"/>
+    <!-- orbit arrows: plan -> act -> observe loop -->
+    <g fill="none" stroke="#ffd59a" stroke-width="4" stroke-linecap="round" filter="url(#glow)">
+      <path d="M -150 -40 A 155 155 0 0 1 40 -150"/>
+      <path d="M 120 -100 A 155 155 0 0 1 110 110"/>
+      <path d="M 60 145 A 155 155 0 0 1 -150 40"/>
+    </g>
+    <g fill="#ffd59a">
+      <path d="M40 -150 l-22 -12 l4 26 z"/>
+      <path d="M110 110 l2 -25 l20 16 z"/>
+      <path d="M-150 40 l-10 -23 l25 2 z"/>
+    </g>
+    <!-- neural core -->
+    <circle r="96" fill="#1a1020" stroke="#ffc46b" stroke-width="3"/>
+    <g stroke="#ffcf8a" stroke-opacity="0.8" stroke-width="2">
+      <line x1="-50" y1="-30" x2="0" y2="-55"/><line x1="0" y1="-55" x2="50" y2="-25"/>
+      <line x1="-50" y1="-30" x2="-30" y2="30"/><line x1="50" y1="-25" x2="35" y2="35"/>
+      <line x1="-30" y1="30" x2="35" y2="35"/><line x1="0" y1="-55" x2="0" y2="5"/>
+      <line x1="-50" y1="-30" x2="0" y2="5"/><line x1="50" y1="-25" x2="0" y2="5"/>
+      <line x1="-30" y1="30" x2="0" y2="5"/><line x1="35" y1="35" x2="0" y2="5"/>
+      <line x1="-30" y1="30" x2="0" y2="65"/><line x1="35" y1="35" x2="0" y2="65"/>
+    </g>
+    <g fill="#fff1d6" filter="url(#glow)">
+      <circle cx="-50" cy="-30" r="8"/><circle cx="0" cy="-55" r="8"/><circle cx="50" cy="-25" r="8"/>
+      <circle cx="0" cy="5" r="11"/><circle cx="-30" cy="30" r="8"/><circle cx="35" cy="35" r="8"/><circle cx="0" cy="65" r="7"/>
+    </g>
+  </g>
+
+  <!-- ===== MCP HUB (center) ===== -->
+  <g transform="translate(1250,680)">
+    <circle r="270" fill="url(#hubGlow)" opacity="0.6"/>
+    <circle r="150" fill="none" stroke="#5fd4ff" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="2 9"/>
+    <!-- hexagonal port -->
+    <polygon points="0,-112 97,-56 97,56 0,112 -97,56 -97,-56" fill="#071a33" stroke="#7fe6ff" stroke-width="4" filter="url(#glow)"/>
+    <polygon points="0,-84 73,-42 73,42 0,84 -73,42 -73,-42" fill="none" stroke="#2aa8ff" stroke-opacity="0.6" stroke-width="2"/>
+    <!-- connector pins -->
+    <g fill="#7fe6ff">
+      <rect x="-40" y="-12" width="14" height="40" rx="3"/>
+      <rect x="-7" y="-12" width="14" height="40" rx="3"/>
+      <rect x="26" y="-12" width="14" height="40" rx="3"/>
+    </g>
+    <text x="0" y="-30" text-anchor="middle" fill="#e6fbff" font-size="40" font-weight="700" letter-spacing="6">MCP</text>
+  </g>
+
+  <!-- ===== SERVER nodes (right) ===== -->
+  <g id="servers"></g>
+
+  <!-- ===== JSON-RPC packets ===== -->
+  <g id="packets"></g>
+
+  <!-- vignette -->
+  <rect width="2400" height="1340" fill="none" stroke="#000" stroke-opacity="0.55" stroke-width="160" filter="url(#blur8)"/>
+</svg>
+
+<script>
+const NS='http://www.w3.org/2000/svg';
+function el(tag,attrs,parent){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);parent&&parent.appendChild(e);return e;}
+// deterministic rng
+let s=7;const rnd=()=>{s=(s*16807)%2147483647;return s/2147483647;};
+
+const stars=document.getElementById('stars');
+for(let i=0;i<260;i++){el('circle',{cx:rnd()*2400,cy:rnd()*1340,r:(rnd()*1.8+0.3).toFixed(2),opacity:(rnd()*0.6+0.1).toFixed(2)},stars);}
+
+const hub={x:1250,y:680};
+const servers=[
+  {x:1820,y:250,icon:'db',c:'#b48cff'},
+  {x:2030,y:470,icon:'file',c:'#7fe6ff'},
+  {x:2090,y:720,icon:'api',c:'#ffb35c'},
+  {x:1990,y:960,icon:'code',c:'#7dffb0'},
+  {x:1780,y:1130,icon:'cal',c:'#ff7a9c'},
+  {x:1700,y:520,icon:'search',c:'#ffe27a'},
+  {x:1690,y:860,icon:'chat',c:'#9cc0ff'},
+];
+const spokes=document.getElementById('spokes');
+const sv=document.getElementById('servers');
+const packets=document.getElementById('packets');
+
+servers.forEach((n,i)=>{
+  const mx=(hub.x+n.x)/2, my=(hub.y+n.y)/2 + (i%2?-50:50);
+  const d=`M${hub.x+100} ${hub.y} Q ${mx} ${my} ${n.x} ${n.y}`;
+  el('path',{d,stroke:n.c,'stroke-width':12,opacity:0.22,filter:'url(#blur8)'},spokes);
+  el('path',{d,stroke:n.c,'stroke-width':2.4,opacity:0.85,'stroke-dasharray':i%2?'0':'12 10'},spokes);
+
+  const g=el('g',{transform:`translate(${n.x},${n.y})`},sv);
+  el('circle',{r:120,fill:'url(#nodeGlow)',opacity:0.6},g);
+  el('rect',{x:-58,y:-58,width:116,height:116,rx:22,fill:'#0b1230',stroke:n.c,'stroke-width':3,filter:'url(#glow)'},g);
+  const ic=el('g',{stroke:n.c,'stroke-width':4,fill:'none','stroke-linecap':'round','stroke-linejoin':'round'},g);
+  switch(n.icon){
+    case 'db':
+      el('ellipse',{cx:0,cy:-22,rx:30,ry:11},ic);
+      el('path',{d:'M-30 -22 V22 A30 11 0 0 0 30 22 V-22'},ic);
+      el('path',{d:'M-30 0 A30 11 0 0 0 30 0'},ic);break;
+    case 'file':
+      el('path',{d:'M-22 -32 H10 L24 -18 V32 H-22 Z'},ic);
+      el('path',{d:'M-12 -6 H14 M-12 8 H14 M-12 22 H6'},ic);break;
+    case 'api':
+      el('path',{d:'M-14 -26 L-32 0 L-14 26 M14 -26 L32 0 L14 26'},ic);
+      el('path',{d:'M6 -30 L-6 30'},ic);break;
+    case 'code':
+      el('rect',{x:-32,y:-26,width:64,height:52,rx:6},ic);
+      el('path',{d:'M-20 -8 L-8 2 L-20 12 M0 14 H18'},ic);break;
+    case 'cal':
+      el('rect',{x:-30,y:-24,width:60,height:54,rx:6},ic);
+      el('path',{d:'M-30 -8 H30 M-14 -34 V-16 M14 -34 V-16'},ic);
+      el('circle',{cx:-10,cy:10,r:3,fill:n.c},ic);el('circle',{cx:10,cy:10,r:3,fill:n.c},ic);break;
+    case 'search':
+      el('circle',{cx:-6,cy:-6,r:20},ic);el('path',{d:'M9 9 L28 28'},ic);break;
+    case 'chat':
+      el('path',{d:'M-30 -22 H30 V14 H-4 L-18 28 V14 H-30 Z'},ic);
+      el('path',{d:'M-16 -4 H16'},ic);break;
+  }
+  // packets along spoke
+  const p=el('path',{d},null);
+  const len=(()=>{const t=document.createElementNS(NS,'svg');document.body.appendChild(t);t.appendChild(p);const L=p.getTotalLength();return [L,p,t];})();
+  for(let k=0;k<5;k++){
+    const pt=len[1].getPointAtLength(len[0]*(0.12+k*0.18+rnd()*0.05));
+    const sz=6+rnd()*9;
+    el('rect',{x:pt.x-sz/2+(rnd()-0.5)*30,y:pt.y-sz/2+(rnd()-0.5)*30,width:sz,height:sz,fill:n.c,opacity:(0.5+rnd()*0.5).toFixed(2),filter:'url(#glow)'},packets);
+  }
+  len[2].remove();
+});
+// packets between agent and hub
+for(let k=0;k<22;k++){
+  const x=640+rnd()*520, y=600+rnd()*160, sz=4+rnd()*10;
+  el('rect',{x,y,width:sz,height:sz,fill:rnd()>0.5?'#ffcf8a':'#7fe6ff',opacity:(0.35+rnd()*0.6).toFixed(2),filter:'url(#glow)'},packets);
+}
+</script>
+</body></html>

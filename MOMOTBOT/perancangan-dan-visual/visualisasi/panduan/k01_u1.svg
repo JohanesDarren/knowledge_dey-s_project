@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380" font-family="'Segoe UI', Arial, sans-serif">
+<rect width="900" height="380" fill="#ffffff"/>
+<rect x="1" y="1" width="898" height="378" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+<rect x="140.0" y="55.0" width="200" height="290" rx="14" fill="#1e293b" stroke="#0b1220" stroke-width="2"/>
+<rect x="198.0" y="39.0" width="84" height="34" rx="9" fill="#a3a3a3" stroke="#525252" stroke-width="2"/>
+<rect x="212.0" y="49.0" width="56" height="13" rx="6" fill="#404040"/>
+<circle cx="140.0" cy="127.0" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="140.0" cy="127.0" r="3.4" fill="#1f2937"/>
+<text x="156.0" y="132.0" font-size="14" fill="#fff" text-anchor="start" font-weight="700" >D0</text>
+<circle cx="340.0" cy="127.0" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="340.0" cy="127.0" r="3.4" fill="#1f2937"/>
+<text x="324.0" y="132.0" font-size="14" fill="#fff" text-anchor="end" font-weight="700" >5V</text>
+<circle cx="140.0" cy="157.0" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="140.0" cy="157.0" r="3.4" fill="#1f2937"/>
+<text x="156.0" y="162.0" font-size="14" fill="#fff" text-anchor="start" font-weight="700" >D1</text>
+<circle cx="340.0" cy="157.0" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="340.0" cy="157.0" r="3.4" fill="#1f2937"/>
+<text x="324.0" y="162.0" font-size="14" fill="#fff" text-anchor="end" font-weight="700" >GND</text>
+<circle cx="140.0" cy="187.0" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="140.0" cy="187.0" r="3.4" fill="#1f2937"/>
+<text x="156.0" y="192.0" font-size="14" fill="#fff" text-anchor="start" font-weight="700" >D2</text>
+<circle cx="340.0" cy="187.0" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="340.0" cy="187.0" r="3.4" fill="#1f2937"/>
+<text x="324.0" y="192.0" font-size="14" fill="#fff" text-anchor="end" font-weight="700" >3V3</text>
+<circle cx="140.0" cy="217.0" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="140.0" cy="217.0" r="3.4" fill="#1f2937"/>
+<text x="156.0" y="222.0" font-size="14" fill="#fff" text-anchor="start" font-weight="700" >D3</text>
+<circle cx="340.0" cy="217.0" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="340.0" cy="217.0" r="3.4" fill="#1f2937"/>
+<text x="324.0" y="222.0" font-size="14" fill="#fff" text-anchor="end" font-weight="700" >D10</text>
+<circle cx="140.0" cy="247.0" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="140.0" cy="247.0" r="3.4" fill="#1f2937"/>
+<text x="156.0" y="252.0" font-size="14" fill="#fff" text-anchor="start" font-weight="700" >D4</text>
+<circle cx="340.0" cy="247.0" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="340.0" cy="247.0" r="3.4" fill="#1f2937"/>
+<text x="324.0" y="252.0" font-size="14" fill="#fff" text-anchor="end" font-weight="700" >D9</text>
+<circle cx="140.0" cy="277.0" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="140.0" cy="277.0" r="3.4" fill="#1f2937"/>
+<text x="156.0" y="282.0" font-size="14" fill="#fff" text-anchor="start" font-weight="700" >D5</text>
+<circle cx="340.0" cy="277.0" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="340.0" cy="277.0" r="3.4" fill="#1f2937"/>
+<text x="324.0" y="282.0" font-size="14" fill="#fff" text-anchor="end" font-weight="700" >D8</text>
+<circle cx="140.0" cy="307.0" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="140.0" cy="307.0" r="3.4" fill="#1f2937"/>
+<text x="156.0" y="312.0" font-size="14" fill="#fff" text-anchor="start" font-weight="700" >D6</text>
+<circle cx="340.0" cy="307.0" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="340.0" cy="307.0" r="3.4" fill="#1f2937"/>
+<text x="324.0" y="312.0" font-size="14" fill="#fff" text-anchor="end" font-weight="700" >D7</text>
+<rect x="202.0" y="125.0" width="76" height="130" rx="5" fill="#cbd5e1" stroke="#94a3b8"/>
+<text x="240.0" y="183.0" font-size="12" fill="#334155" text-anchor="middle" font-weight="700" >ESP32</text>
+<text x="240.0" y="199.0" font-size="12" fill="#334155" text-anchor="middle" font-weight="700" >-S3</text>
+<circle cx="264.0" cy="141.0" r="6" fill="#facc15" stroke="#a16207"/>
+<text x="240.0" y="285.0" font-size="10.5" fill="#94a3b8" text-anchor="middle" font-weight="400" >U.FL ↑ antena</text>
+<text x="240.0" y="329.0" font-size="12" fill="#e2e8f0" text-anchor="middle" font-weight="700" >XIAO ESP32S3 (atas)</text>
+<rect x="470" y="34" width="46" height="32" rx="8" fill="#111827"/>
+<text x="479.0" y="57.0" font-size="18" fill="#fff" text-anchor="start" font-weight="800" >U1</text>
+<text x="470.0" y="98.0" font-size="21" fill="#111827" text-anchor="start" font-weight="700" >Seeed XIAO ESP32S3</text>
+<text x="470.0" y="124.0" font-size="15" fill="#2563eb" text-anchor="start" font-weight="600" >Otak Momot</text>
+<text x="470.0" y="160.0" font-size="14" fill="#6b7280" text-anchor="start" font-weight="700" >Cara mengenali:</text>
+<text x="470.0" y="186.0" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="400" >• Papan kecil ±21 × 18 mm, USB-C di satu ujung</text>
+<text x="470.0" y="211.0" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="400" >• 7 kaki di tiap sisi (total 14)</text>
+<text x="470.0" y="236.0" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="400" >• Tutup logam bertulisan ESP32-S3</text>
+<text x="470.0" y="261.0" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="400" >• Soket antena U.FL kecil + antena tempel</text>
+<text x="470.0" y="286.0" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="400" >• Di bawah: pad BAT+ dan BAT−</text>
+</svg>

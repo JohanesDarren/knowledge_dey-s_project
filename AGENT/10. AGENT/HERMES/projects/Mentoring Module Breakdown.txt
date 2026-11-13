@@ -1,0 +1,53 @@
+Mentoring Module Breakdown!
+
+Question A1: in learner page, mentors catalog must seen to their page as well, so the first page would be show mentors catalog. each mentor card would show their own pricing, speciality, experiences, and for detail describe of them, learners could check on the next page by clicking each mentor card.
+
+Question A2: one page will show 3 mentor for a row and 3 to column, above it use pagination style
+
+Question B1: yes, every tentor could customize their own data and calendar with schedule at their own page also, and at learner page they will has to pay first, give some information page that they got succeed pay them
+
+Question B2: after booking, learner will get some information that their got succeed pay them and there is "back" button to back to homepage
+
+Question C1: i think learners would be committed to one session, then tentor would approve their request. if someday learners want to cancel their session, the cost will be refunded but not fully refund.
+
+Question C2: after their session done, learner could rate their tentor but not strictly filled, they can ignore it, but system would give some notification later after their session is done
+
+Question D1: if tentor was add their schedule to their own calendar, it shows too at tentor's detail at learner page. and when learner try to commit session, system automatically decline it
+
+Question E1: it shows to learner page whatever tentor response with
+
+Question E2: yes, tentor could edit the meet's link by they own
+
+Question F1: no need that pending i guess
+
+Question F2: for now, we don't need that. just make tentor create schedule manually
+
+Question G1: expertise tags are created by admin and added by admin also, tentor just can't edit or request
+
+Question G2: yeah they can upload their CV then they can make it shows to everyone or just keep it by theyself
+
+Question H1: like at tentor dashboard there's like one section that shows earnings detail, not at different tab.
+
+Question H2: for now make it just like a display-only since we as admin would transfer it manually, but next time tentor will have their gateway.
+
+Question I1: yes, they will notification email to complete their data
+
+Question I2: yea give it to tentor
+
+Question J1: maybe admin could oversight to keep it safely
+
+Question J2: yes, abosulutely at some feature like finance, list of mentee
+
+Question K1: at a simply way it does like you told, but learner books would be expired after 3 days if tentor doesn't approve it
+
+Question K2: it'll be auto-expire since tentor doesn't mark it
+
+Question L1: make it just placeholder link, and give some notification so tentor will update to be real link for meeting
+
+Question L2: absolutely, it's automatically notified all related person from that meeting. before the meeting system would notify to remind them, cancel meeting then system would notify to confirm that cancelled for them, completed meeting system would say thanks to them.
+
+
+
+
+
+

@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="900" viewBox="0 0 1320 900" font-family="'Segoe UI', Arial, sans-serif">
+<rect width="1320" height="900" fill="#ffffff"/>
+<text x="40" y="44" font-size="26" font-weight="700" fill="#111827">U1 — Pinout XIAO ESP32S3 dan tujuan setiap kaki</text>
+<text x="40" y="72" font-size="15" fill="#4b5563">Dilihat dari ATAS, USB-C di atas. Warna label = warna net/kabel. Sambung sesuai tulisan di ujung label.</text>
+<rect x="530" y="110" width="260" height="380" rx="16" fill="#1e293b" stroke="#0f172a" stroke-width="2"/>
+<rect x="615" y="92" width="90" height="38" rx="9" fill="#9ca3af" stroke="#4b5563" stroke-width="2"/>
+<rect x="628" y="104" width="64" height="14" rx="7" fill="#374151"/>
+<text x="660" y="155" font-size="13" fill="#cbd5e1" text-anchor="middle">USB-C (upload &amp; Serial)</text>
+<text x="660" y="468" font-size="16" font-weight="700" fill="#e2e8f0" text-anchor="middle">XIAO ESP32S3</text>
+<line x1="530" y1="190" x2="470" y2="190" stroke="#9333ea" stroke-width="4"/>
+<circle cx="530" cy="190" r="12" fill="#d4a017" stroke="#92400e" stroke-width="1.5"/><circle cx="530" cy="190" r="5" fill="#1e293b"/>
+<text x="550" y="195" font-size="15" font-weight="700" fill="#fff">D0</text>
+<text x="582" y="195" font-size="12" fill="#94a3b8">GPIO1</text>
+<rect x="352" y="179" width="118" height="22" rx="11" fill="#9333ea"/><text x="411.0" y="194.5" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">BAT_ADC</text>
+<text x="340" y="195" font-size="15" fill="#111827" text-anchor="end">titik ADC P1 (R1 · R2 · C1)</text>
+<line x1="530" y1="232" x2="470" y2="232" stroke="#2563eb" stroke-width="4"/>
+<circle cx="530" cy="232" r="12" fill="#d4a017" stroke="#92400e" stroke-width="1.5"/><circle cx="530" cy="232" r="5" fill="#1e293b"/>
+<text x="550" y="237" font-size="15" font-weight="700" fill="#fff">D1</text>
+<text x="582" y="237" font-size="12" fill="#94a3b8">GPIO2</text>
+<rect x="352" y="221" width="118" height="22" rx="11" fill="#2563eb"/><text x="411.0" y="236.5" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">I2S_BCLK</text>
+<text x="340" y="237" font-size="15" fill="#111827" text-anchor="end">M2 SCK  +  M3 BCLK</text>
+<line x1="530" y1="274" x2="470" y2="274" stroke="#0891b2" stroke-width="4"/>
+<circle cx="530" cy="274" r="12" fill="#d4a017" stroke="#92400e" stroke-width="1.5"/><circle cx="530" cy="274" r="5" fill="#1e293b"/>
+<text x="550" y="279" font-size="15" font-weight="700" fill="#fff">D2</text>
+<text x="582" y="279" font-size="12" fill="#94a3b8">GPIO3</text>
+<rect x="352" y="263" width="118" height="22" rx="11" fill="#0891b2"/><text x="411.0" y="278.5" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">I2S_WS</text>
+<text x="340" y="279" font-size="15" fill="#111827" text-anchor="end">M2 WS  +  M3 LRC</text>
+<line x1="530" y1="316" x2="470" y2="316" stroke="#16a34a" stroke-width="4"/>
+<circle cx="530" cy="316" r="12" fill="#d4a017" stroke="#92400e" stroke-width="1.5"/><circle cx="530" cy="316" r="5" fill="#1e293b"/>
+<text x="550" y="321" font-size="15" font-weight="700" fill="#fff">D3</text>
+<text x="582" y="321" font-size="12" fill="#94a3b8">GPIO4</text>
+<rect x="352" y="305" width="118" height="22" rx="11" fill="#16a34a"/><text x="411.0" y="320.5" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">MIC_DATA</text>
+<text x="340" y="321" font-size="15" fill="#111827" text-anchor="end">M2 SD</text>
+<line x1="530" y1="358" x2="470" y2="358" stroke="#db2777" stroke-width="4"/>
+<circle cx="530" cy="358" r="12" fill="#d4a017" stroke="#92400e" stroke-width="1.5"/><circle cx="530" cy="358" r="5" fill="#1e293b"/>
+<text x="550" y="363" font-size="15" font-weight="700" fill="#fff">D4</text>
+<text x="582" y="363" font-size="12" fill="#94a3b8">GPIO5</text>
+<rect x="352" y="347" width="118" height="22" rx="11" fill="#db2777"/><text x="411.0" y="362.5" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">I2C_SDA</text>
+<text x="340" y="363" font-size="15" fill="#111827" text-anchor="end">M4 SDA</text>
+<line x1="530" y1="400" x2="470" y2="400" stroke="#7c3aed" stroke-width="4"/>
+<circle cx="530" cy="400" r="12" fill="#d4a017" stroke="#92400e" stroke-width="1.5"/><circle cx="530" cy="400" r="5" fill="#1e293b"/>
+<text x="550" y="405" font-size="15" font-weight="700" fill="#fff">D5</text>
+<text x="582" y="405" font-size="12" fill="#94a3b8">GPIO6</text>
+<rect x="352" y="389" width="118" height="22" rx="11" fill="#7c3aed"/><text x="411.0" y="404.5" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">I2C_SCL</text>
+<text x="340" y="405" font-size="15" fill="#111827" text-anchor="end">M4 SCL</text>
+<line x1="530" y1="442" x2="470" y2="442" stroke="#b45309" stroke-width="4"/>
+<circle cx="530" cy="442" r="12" fill="#d4a017" stroke="#92400e" stroke-width="1.5"/><circle cx="530" cy="442" r="5" fill="#1e293b"/>
+<text x="550" y="447" font-size="15" font-weight="700" fill="#fff">D6</text>
+<text x="582" y="447" font-size="12" fill="#94a3b8">GPIO43</text>
+<rect x="352" y="431" width="118" height="22" rx="11" fill="#b45309"/><text x="411.0" y="446.5" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">LCD_DC</text>
+<text x="340" y="447" font-size="15" fill="#111827" text-anchor="end">M1 DC</text>
+<line x1="790" y1="190" x2="826" y2="190" stroke="#9ca3af" stroke-width="3" stroke-dasharray="4 3"/>
+<path d="M826 183 l14 14 M840 183 l-14 14" stroke="#dc2626" stroke-width="3"/>
+<text x="852" y="195" font-size="15" font-weight="700" fill="#dc2626">TIDAK disambung (langsung USB-C)</text>
+<circle cx="790" cy="190" r="12" fill="#d4a017" stroke="#92400e" stroke-width="1.5"/><circle cx="790" cy="190" r="5" fill="#1e293b"/>
+<text x="770" y="195" font-size="15" font-weight="700" fill="#fff" text-anchor="end">5V</text>
+<line x1="790" y1="232" x2="850" y2="232" stroke="#1f2937" stroke-width="4"/>
+<rect x="850" y="221" width="118" height="22" rx="11" fill="#1f2937"/><text x="909.0" y="236.5" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">GND</text>
+<text x="980" y="237" font-size="15" fill="#111827">rel GND papan P1</text>
+<circle cx="790" cy="232" r="12" fill="#d4a017" stroke="#92400e" stroke-width="1.5"/><circle cx="790" cy="232" r="5" fill="#1e293b"/>
+<text x="770" y="237" font-size="15" font-weight="700" fill="#fff" text-anchor="end">GND</text>
+<line x1="790" y1="274" x2="850" y2="274" stroke="#f97316" stroke-width="4"/>
+<rect x="850" y="263" width="118" height="22" rx="11" fill="#f97316"/><text x="909.0" y="278.5" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">3V3</text>
+<text x="980" y="279" font-size="15" fill="#111827">rel 3V3 papan P1</text>
+<circle cx="790" cy="274" r="12" fill="#d4a017" stroke="#92400e" stroke-width="1.5"/><circle cx="790" cy="274" r="5" fill="#1e293b"/>
+<text x="770" y="279" font-size="15" font-weight="700" fill="#fff" text-anchor="end">3V3</text>
+<line x1="790" y1="316" x2="850" y2="316" stroke="#c2410c" stroke-width="4"/>
+<rect x="850" y="305" width="118" height="22" rx="11" fill="#c2410c"/><text x="909.0" y="320.5" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">LCD_DATA</text>
+<text x="980" y="321" font-size="15" fill="#111827">M1 SDA</text>
+<circle cx="790" cy="316" r="12" fill="#d4a017" stroke="#92400e" stroke-width="1.5"/><circle cx="790" cy="316" r="5" fill="#1e293b"/>
+<text x="770" y="321" font-size="15" font-weight="700" fill="#fff" text-anchor="end">D10</text>
+<text x="728" y="321" font-size="12" fill="#94a3b8" text-anchor="end">GPIO9</text>
+<line x1="790" y1="358" x2="850" y2="358" stroke="#65a30d" stroke-width="4"/>
+<rect x="850" y="347" width="118" height="22" rx="11" fill="#65a30d"/><text x="909.0" y="362.5" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">AMP_DATA</text>
+<text x="980" y="363" font-size="15" fill="#111827">M3 DIN</text>
+<circle cx="790" cy="358" r="12" fill="#d4a017" stroke="#92400e" stroke-width="1.5"/><circle cx="790" cy="358" r="5" fill="#1e293b"/>
+<text x="770" y="363" font-size="15" font-weight="700" fill="#fff" text-anchor="end">D9</text>
+<text x="736" y="363" font-size="12" fill="#94a3b8" text-anchor="end">GPIO8</text>
+<line x1="790" y1="400" x2="850" y2="400" stroke="#4f46e5" stroke-width="4"/>
+<rect x="850" y="389" width="118" height="22" rx="11" fill="#4f46e5"/><text x="909.0" y="404.5" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">LCD_CLK</text>
+<text x="980" y="405" font-size="15" fill="#111827">M1 SCL</text>
+<circle cx="790" cy="400" r="12" fill="#d4a017" stroke="#92400e" stroke-width="1.5"/><circle cx="790" cy="400" r="5" fill="#1e293b"/>
+<text x="770" y="405" font-size="15" font-weight="700" fill="#fff" text-anchor="end">D8</text>
+<text x="736" y="405" font-size="12" fill="#94a3b8" text-anchor="end">GPIO7</text>
+<line x1="790" y1="442" x2="850" y2="442" stroke="#0d9488" stroke-width="4"/>
+<rect x="850" y="431" width="118" height="22" rx="11" fill="#0d9488"/><text x="909.0" y="446.5" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">LCD_CS</text>
+<text x="980" y="447" font-size="15" fill="#111827">M1 CS</text>
+<circle cx="790" cy="442" r="12" fill="#d4a017" stroke="#92400e" stroke-width="1.5"/><circle cx="790" cy="442" r="5" fill="#1e293b"/>
+<text x="770" y="447" font-size="15" font-weight="700" fill="#fff" text-anchor="end">D7</text>
+<text x="736" y="447" font-size="12" fill="#94a3b8" text-anchor="end">GPIO44</text>
+<text x="350" y="508" font-size="13" fill="#6b7280">← sisi kiri: D0 (atas) … D6 (bawah)</text>
+<text x="850" y="508" font-size="13" fill="#6b7280">sisi kanan: 5V (atas) … D7 (bawah) →</text>
+<text x="40" y="566" font-size="20" font-weight="700" fill="#111827">Sisi BAWAH XIAO — pad baterai</text>
+<text x="40" y="590" font-size="14" fill="#4b5563">Board dibalik. Pad ada dekat USB-C, bertanda + dan − di PCB. Selalu baca tanda di PCB-nya sendiri.</text>
+<rect x="530" y="620" width="260" height="250" rx="16" fill="#1e293b" stroke="#0f172a" stroke-width="2"/>
+<rect x="615" y="602" width="90" height="38" rx="9" fill="#9ca3af" stroke="#4b5563" stroke-width="2"/>
+<text x="660" y="670" font-size="13" fill="#cbd5e1" text-anchor="middle">USB-C</text>
+<rect x="590" y="690" width="40" height="30" rx="4" fill="#d4a017" stroke="#92400e" stroke-width="1.5"/>
+<text x="610" y="745" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">+</text>
+<path d="M590 705 H470" stroke="#ef4444" stroke-width="4" fill="none"/>
+<rect x="352" y="694" width="118" height="22" rx="11" fill="#ef4444"/><text x="411.0" y="709.5" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">VBAT</text>
+<text x="340" y="710" font-size="15" fill="#111827" text-anchor="end">pad BAT+ → rel VBAT papan P1 (dari SW1 kaki 2)</text>
+<rect x="690" y="690" width="40" height="30" rx="4" fill="#d4a017" stroke="#92400e" stroke-width="1.5"/>
+<text x="710" y="745" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">−</text>
+<path d="M730 705 H850" stroke="#1f2937" stroke-width="4" fill="none"/>
+<rect x="850" y="694" width="118" height="22" rx="11" fill="#1f2937"/><text x="909.0" y="709.5" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">GND</text>
+<text x="980" y="710" font-size="15" fill="#111827">pad BAT− → rel GND papan P1</text>
+<text x="660" y="800" font-size="12.5" fill="#cbd5e1" text-anchor="middle">tinning ±330 °C, 1–2 detik</text>
+<text x="660" y="820" font-size="12.5" fill="#cbd5e1" text-anchor="middle">kabel 26–28 AWG, tahan lem panas</text>
+<text x="852" y="770" font-size="14" fill="#374151">• Tombol B (bawaan) = tombol bicara · R = reset</text>
+<text x="852" y="794" font-size="14" fill="#374151">• Upload gagal: tahan B, tekan R, lepas B</text>
+<text x="852" y="818" font-size="14" fill="#374151">• Antena U.FL wajib dipasang (WiFi)</text>
+<text x="852" y="842" font-size="14" fill="#374151">• Cek multimeter: BAT+ ↔ BAT− TIDAK bunyi</text>
+<rect x="40" y="760" width="440" height="96" rx="10" fill="#fef2f2" stroke="#fca5a5"/>
+<text x="58" y="788" font-size="15" font-weight="700" fill="#b91c1c">⚠ Jangan pakai pin 5V untuk baterai</text>
+<text x="58" y="812" font-size="13.5" fill="#7f1d1d">Pin 5V tersambung langsung ke USB-C. Baterai di sana</text>
+<text x="58" y="832" font-size="13.5" fill="#7f1d1d">= 5 V laptop masuk ke baterai tanpa pengaturan.</text>
+</svg>

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="820" viewBox="0 0 1000 820" font-family="'Segoe UI', Arial, sans-serif">
+<rect width="1000" height="820" fill="#ffffff"/>
+<text x="36.0" y="44.0" font-size="25" fill="#111827" text-anchor="start" font-weight="700" >Langkah 3 — Mikrofon INMP441 (M2)</text>
+<text x="36.0" y="72.0" font-size="15" fill="#4b5563" text-anchor="start" font-weight="400" >3 kabel dari XIAO ke mic + 3 kabel daya ke rel P1.</text>
+<rect x="560" y="130" width="200" height="290" rx="14" fill="#1e293b" stroke="#0b1220" stroke-width="2"/>
+<rect x="618" y="114" width="84" height="34" rx="9" fill="#a3a3a3" stroke="#525252" stroke-width="2"/>
+<rect x="632" y="124" width="56" height="13" rx="6" fill="#404040"/>
+<circle cx="560" cy="202" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="560" cy="202" r="3.4" fill="#1f2937"/>
+<text x="576.0" y="207.0" font-size="14" fill="#fff" text-anchor="start" font-weight="700" >D0</text>
+<circle cx="760" cy="202" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="760" cy="202" r="3.4" fill="#1f2937"/>
+<text x="744.0" y="207.0" font-size="14" fill="#fff" text-anchor="end" font-weight="700" >5V</text>
+<circle cx="560" cy="232" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="560" cy="232" r="3.4" fill="#1f2937"/>
+<text x="576.0" y="237.0" font-size="14" fill="#fff" text-anchor="start" font-weight="700" >D1</text>
+<circle cx="760" cy="232" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="760" cy="232" r="3.4" fill="#1f2937"/>
+<text x="744.0" y="237.0" font-size="14" fill="#fff" text-anchor="end" font-weight="700" >GND</text>
+<circle cx="560" cy="262" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="560" cy="262" r="3.4" fill="#1f2937"/>
+<text x="576.0" y="267.0" font-size="14" fill="#fff" text-anchor="start" font-weight="700" >D2</text>
+<circle cx="760" cy="262" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="760" cy="262" r="3.4" fill="#1f2937"/>
+<text x="744.0" y="267.0" font-size="14" fill="#fff" text-anchor="end" font-weight="700" >3V3</text>
+<circle cx="560" cy="292" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="560" cy="292" r="3.4" fill="#1f2937"/>
+<text x="576.0" y="297.0" font-size="14" fill="#fff" text-anchor="start" font-weight="700" >D3</text>
+<circle cx="760" cy="292" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="760" cy="292" r="3.4" fill="#1f2937"/>
+<text x="744.0" y="297.0" font-size="14" fill="#fff" text-anchor="end" font-weight="700" >D10</text>
+<circle cx="560" cy="322" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="560" cy="322" r="3.4" fill="#1f2937"/>
+<text x="576.0" y="327.0" font-size="14" fill="#fff" text-anchor="start" font-weight="700" >D4</text>
+<circle cx="760" cy="322" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="760" cy="322" r="3.4" fill="#1f2937"/>
+<text x="744.0" y="327.0" font-size="14" fill="#fff" text-anchor="end" font-weight="700" >D9</text>
+<circle cx="560" cy="352" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="560" cy="352" r="3.4" fill="#1f2937"/>
+<text x="576.0" y="357.0" font-size="14" fill="#fff" text-anchor="start" font-weight="700" >D5</text>
+<circle cx="760" cy="352" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="760" cy="352" r="3.4" fill="#1f2937"/>
+<text x="744.0" y="357.0" font-size="14" fill="#fff" text-anchor="end" font-weight="700" >D8</text>
+<circle cx="560" cy="382" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="560" cy="382" r="3.4" fill="#1f2937"/>
+<text x="576.0" y="387.0" font-size="14" fill="#fff" text-anchor="start" font-weight="700" >D6</text>
+<circle cx="760" cy="382" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="760" cy="382" r="3.4" fill="#1f2937"/>
+<text x="744.0" y="387.0" font-size="14" fill="#fff" text-anchor="end" font-weight="700" >D7</text>
+<rect x="622" y="200" width="76" height="130" rx="5" fill="#cbd5e1" stroke="#94a3b8"/>
+<text x="660.0" y="258.0" font-size="12" fill="#334155" text-anchor="middle" font-weight="700" >ESP32</text>
+<text x="660.0" y="274.0" font-size="12" fill="#334155" text-anchor="middle" font-weight="700" >-S3</text>
+<circle cx="684" cy="216" r="6" fill="#facc15" stroke="#a16207"/>
+<text x="660.0" y="360.0" font-size="10.5" fill="#94a3b8" text-anchor="middle" font-weight="400" >U.FL ↑ antena</text>
+<text x="660.0" y="404.0" font-size="12" fill="#e2e8f0" text-anchor="middle" font-weight="700" >XIAO ESP32S3 (atas)</text>
+<circle cx="275" cy="585" r="85" fill="#1e3a8a" stroke="#172554" stroke-width="2"/>
+<rect x="252" y="566" width="46" height="36" rx="4" fill="#d4d4d8" stroke="#71717a"/>
+<circle cx="275" cy="584" r="4" fill="#3f3f46"/>
+<text x="275.0" y="620.0" font-size="11" fill="#cbd5e1" text-anchor="middle" font-weight="700" >INMP441</text>
+<text x="275.0" y="636.0" font-size="10" fill="#94a3b8" text-anchor="middle" font-weight="400" >lubang mic</text>
+<rect x="205" y="543" width="14" height="14" rx="2" fill="#e0b12a" stroke="#8a5a00"/><circle cx="212" cy="550" r="3.2" fill="#1f2937"/>
+<text x="226.0" y="554.0" font-size="11.5" fill="#fff" text-anchor="start" font-weight="700" >L/R</text>
+<rect x="205" y="578" width="14" height="14" rx="2" fill="#e0b12a" stroke="#8a5a00"/><circle cx="212" cy="585" r="3.2" fill="#1f2937"/>
+<text x="226.0" y="589.0" font-size="11.5" fill="#fff" text-anchor="start" font-weight="700" >WS</text>
+<rect x="205" y="613" width="14" height="14" rx="2" fill="#e0b12a" stroke="#8a5a00"/><circle cx="212" cy="620" r="3.2" fill="#1f2937"/>
+<text x="226.0" y="624.0" font-size="11.5" fill="#fff" text-anchor="start" font-weight="700" >SCK</text>
+<rect x="331" y="543" width="14" height="14" rx="2" fill="#e0b12a" stroke="#8a5a00"/><circle cx="338" cy="550" r="3.2" fill="#1f2937"/>
+<text x="324.0" y="554.0" font-size="11.5" fill="#fff" text-anchor="end" font-weight="700" >SD</text>
+<rect x="331" y="578" width="14" height="14" rx="2" fill="#e0b12a" stroke="#8a5a00"/><circle cx="338" cy="585" r="3.2" fill="#1f2937"/>
+<text x="324.0" y="589.0" font-size="11.5" fill="#fff" text-anchor="end" font-weight="700" >VDD</text>
+<rect x="331" y="613" width="14" height="14" rx="2" fill="#e0b12a" stroke="#8a5a00"/><circle cx="338" cy="620" r="3.2" fill="#1f2937"/>
+<text x="324.0" y="624.0" font-size="11.5" fill="#fff" text-anchor="end" font-weight="700" >GND</text>
+<path d="M560.0 292.0 L532.0 292.0 Q520.0 292.0 520.0 304.0 L520.0 538.0 Q520.0 550.0 508.0 550.0 L338.0 550.0" stroke="#ffffff" stroke-width="11" fill="none" stroke-linejoin="round"/>
+<path d="M560.0 292.0 L532.0 292.0 Q520.0 292.0 520.0 304.0 L520.0 538.0 Q520.0 550.0 508.0 550.0 L338.0 550.0" stroke="#16a34a" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="560" cy="292" r="5.5" fill="#16a34a" stroke="#fff" stroke-width="1.5"/>
+<circle cx="338" cy="550" r="5.5" fill="#16a34a" stroke="#fff" stroke-width="1.5"/>
+<path d="M560.0 262.0 L507.0 262.0 Q495.0 262.0 495.0 274.0 L495.0 458.0 Q495.0 470.0 483.0 470.0 L107.0 470.0 Q95.0 470.0 95.0 482.0 L95.0 573.0 Q95.0 585.0 107.0 585.0 L212.0 585.0" stroke="#ffffff" stroke-width="11" fill="none" stroke-linejoin="round"/>
+<path d="M560.0 262.0 L507.0 262.0 Q495.0 262.0 495.0 274.0 L495.0 458.0 Q495.0 470.0 483.0 470.0 L107.0 470.0 Q95.0 470.0 95.0 482.0 L95.0 573.0 Q95.0 585.0 107.0 585.0 L212.0 585.0" stroke="#06b6d4" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="560" cy="262" r="5.5" fill="#06b6d4" stroke="#fff" stroke-width="1.5"/>
+<circle cx="212" cy="585" r="5.5" fill="#06b6d4" stroke="#fff" stroke-width="1.5"/>
+<path d="M560.0 232.0 L482.0 232.0 Q470.0 232.0 470.0 244.0 L470.0 433.0 Q470.0 445.0 458.0 445.0 L77.0 445.0 Q65.0 445.0 65.0 457.0 L65.0 608.0 Q65.0 620.0 77.0 620.0 L212.0 620.0" stroke="#ffffff" stroke-width="11" fill="none" stroke-linejoin="round"/>
+<path d="M560.0 232.0 L482.0 232.0 Q470.0 232.0 470.0 244.0 L470.0 433.0 Q470.0 445.0 458.0 445.0 L77.0 445.0 Q65.0 445.0 65.0 457.0 L65.0 608.0 Q65.0 620.0 77.0 620.0 L212.0 620.0" stroke="#2563eb" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="560" cy="232" r="5.5" fill="#2563eb" stroke="#fff" stroke-width="1.5"/>
+<circle cx="212" cy="620" r="5.5" fill="#2563eb" stroke="#fff" stroke-width="1.5"/>
+<line x1="338" y1="585" x2="356" y2="585" stroke="#f97316" stroke-width="5.5"/>
+<circle cx="338" cy="585" r="5.5" fill="#f97316" stroke="#fff" stroke-width="1.5"/>
+<line x1="338" y1="620" x2="356" y2="620" stroke="#111827" stroke-width="5.5"/>
+<circle cx="338" cy="620" r="5.5" fill="#111827" stroke="#fff" stroke-width="1.5"/>
+<line x1="212" y1="550" x2="198" y2="550" stroke="#111827" stroke-width="5.5"/>
+<circle cx="212" cy="550" r="5.5" fill="#111827" stroke="#fff" stroke-width="1.5"/>
+<circle cx="520.0" cy="421.0" r="15" fill="#fff" stroke="#16a34a" stroke-width="4"/>
+<text x="520.0" y="426.5" font-size="15" fill="#111827" text-anchor="middle" font-weight="800" >3</text>
+<circle cx="295.0" cy="470.0" r="15" fill="#fff" stroke="#06b6d4" stroke-width="4"/>
+<text x="295.0" y="475.5" font-size="15" fill="#111827" text-anchor="middle" font-weight="800" >2</text>
+<circle cx="267.5" cy="445.0" r="15" fill="#fff" stroke="#2563eb" stroke-width="4"/>
+<text x="267.5" y="450.5" font-size="15" fill="#111827" text-anchor="middle" font-weight="800" >1</text>
+<rect x="356" y="573" width="62.199999999999996" height="24" rx="7" fill="#f97316"/>
+<text x="387.1" y="589.5" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="700" >rel 3V3</text>
+<circle cx="436.2" cy="585" r="14" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<text x="436.2" y="590.0" font-size="14" fill="#111827" text-anchor="middle" font-weight="800" >4</text>
+<rect x="356" y="608" width="62.199999999999996" height="24" rx="7" fill="#111827"/>
+<text x="387.1" y="624.5" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="700" >rel GND</text>
+<circle cx="436.2" cy="620" r="14" fill="#fff" stroke="#111827" stroke-width="4"/>
+<text x="436.2" y="625.0" font-size="14" fill="#111827" text-anchor="middle" font-weight="800" >5</text>
+<rect x="135.8" y="538" width="62.199999999999996" height="24" rx="7" fill="#111827"/>
+<text x="166.9" y="554.5" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="700" >rel GND</text>
+<circle cx="117.80000000000001" cy="550" r="14" fill="#fff" stroke="#111827" stroke-width="4"/>
+<text x="117.8" y="555.0" font-size="14" fill="#111827" text-anchor="middle" font-weight="800" >6</text>
+<rect x="36" y="735" width="928" height="58" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+<circle cx="64" cy="764" r="13" fill="#fff" stroke="#2563eb" stroke-width="4"/>
+<text x="64.0" y="769.0" font-size="13" fill="#111827" text-anchor="middle" font-weight="800" >1</text>
+<text x="86.0" y="769.0" font-size="14" fill="#111827" text-anchor="start" font-weight="400" >= nomor kabel di tabel</text>
+<rect x="270" y="752" width="62" height="24" rx="7" fill="#f97316"/>
+<text x="301.0" y="769.0" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="700" >rel 3V3</text>
+<text x="342.0" y="769.0" font-size="14" fill="#111827" text-anchor="start" font-weight="400" >= kabel pendek dari kaki ini ke rel tersebut di papan P1</text>
+</svg>

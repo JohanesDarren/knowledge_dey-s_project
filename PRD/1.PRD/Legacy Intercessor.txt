@@ -1,0 +1,43 @@
+1. Presentation & Application Layer (Frontend)
+Framework: Quasar Framework built on Vue.js (configured as a Single Page Application / Progressive Web App).
+
+UI & Components: Material Design implementation (q-table, q-icon, navigation drawers, modal overlays, filter chips, action toolbars).
+
+Typography & Icons: High-Contrast Serif as primary font used likely impact, Futura Bold/Heavy, and secondary is using Clean Sans-Serif likely Inter or Plus Jakarta Sans
+
+Client-side State & Data Operations: Asynchronous REST client handling real-time search/filtering, dynamic column toggling, payload parsing, and CSV data stream compilation.
+
+2. API & Server Runtime Layer (Backend)
+Primary Language / Engine: Likely Go (Golang) using a lightweight web framework (Gin, Fiber, or Echo).
+
+API Routing Architecture: Standard RESTful API structure with strict UUID v4 resource identifiers (e.g., /forms/{uuid}).
+
+3. Data & Storage Layer
+Relational DBMS: PostgreSQL
+
+Ideation:
+A Platform that helps intercessor to manage all prayer request and praise report from church members.problem comes from some intercessors still using spreadsheet as main manageable data platfrom, but after they inserted all new prayer/praise to spreadsheet, they must summarize those all and make into a presentable document so they can show it videotron on church, the design has templated, but they always need to change/fill with new summarized one.
+
+from those issues, how if i build the centralized prayer request and praise report that sorted by date, category, gender, priority (urgent/not), and then they can ask AI for help to summarize those so they can use it to templated design, then the last one the can generate a new design(with new prayer and praise) and export to be .png or .pdf file. 
+
+for your information: our church has named Legacy Sukawarna, it's Saturday service at 5PM in GBI Aruna, Bandung, Indonesia. we have 4 intercessors, who need to stand by at prayer booth for Saturday service as well.
+
+MAIN Color:
+1. #000000
+2. #FFFFFF
+3. #FF5500
+
+ Core Feature:
+- Dashboard: additional from me-> urgency member, deadline to make the new present design
+- CRUD prayer request(prayer request was identic with #E5AD38)
+- CRUD praise report (praise report was identic with #E5AD38)
+- AI summarize and sorting by category
+- Create new present document (with templated design) and add new summarized prayer and praise. prayer and praise have different templated design
+- Form Urgency and Approached Status: this feature for intercessors update if they have approach someone who has urgency about their prayer/praise then they can report there(documentation, someone's life update, currently condition, date, etc)
+- Scheduling Intercessor to Manage Prayer Booth at Saturday Service.
+
+Platform: Web App but Responsive for mobile phone usability, from browser this web app could be installed and looks like mobile app like this app: https://devotional.sukawarna-legacy.web.id -> one of our church app as well
+
+
+
+

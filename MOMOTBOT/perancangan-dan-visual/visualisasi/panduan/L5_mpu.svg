@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="820" viewBox="0 0 1000 820" font-family="'Segoe UI', Arial, sans-serif">
+<rect width="1000" height="820" fill="#ffffff"/>
+<text x="36.0" y="44.0" font-size="25" fill="#111827" text-anchor="start" font-weight="700" >Langkah 5 — Sensor gerak MPU-6050 / GY-521 (M4)</text>
+<text x="36.0" y="72.0" font-size="15" fill="#4b5563" text-anchor="start" font-weight="400" >2 kabel dari XIAO + 2 kabel daya ke rel P1. Pin XDA, XCL, AD0, INT dibiarkan kosong.</text>
+<rect x="600" y="130" width="200" height="290" rx="14" fill="#1e293b" stroke="#0b1220" stroke-width="2"/>
+<rect x="658" y="114" width="84" height="34" rx="9" fill="#a3a3a3" stroke="#525252" stroke-width="2"/>
+<rect x="672" y="124" width="56" height="13" rx="6" fill="#404040"/>
+<circle cx="600" cy="202" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="600" cy="202" r="3.4" fill="#1f2937"/>
+<text x="616.0" y="207.0" font-size="14" fill="#fff" text-anchor="start" font-weight="700" >D0</text>
+<circle cx="800" cy="202" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="800" cy="202" r="3.4" fill="#1f2937"/>
+<text x="784.0" y="207.0" font-size="14" fill="#fff" text-anchor="end" font-weight="700" >5V</text>
+<circle cx="600" cy="232" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="600" cy="232" r="3.4" fill="#1f2937"/>
+<text x="616.0" y="237.0" font-size="14" fill="#fff" text-anchor="start" font-weight="700" >D1</text>
+<circle cx="800" cy="232" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="800" cy="232" r="3.4" fill="#1f2937"/>
+<text x="784.0" y="237.0" font-size="14" fill="#fff" text-anchor="end" font-weight="700" >GND</text>
+<circle cx="600" cy="262" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="600" cy="262" r="3.4" fill="#1f2937"/>
+<text x="616.0" y="267.0" font-size="14" fill="#fff" text-anchor="start" font-weight="700" >D2</text>
+<circle cx="800" cy="262" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="800" cy="262" r="3.4" fill="#1f2937"/>
+<text x="784.0" y="267.0" font-size="14" fill="#fff" text-anchor="end" font-weight="700" >3V3</text>
+<circle cx="600" cy="292" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="600" cy="292" r="3.4" fill="#1f2937"/>
+<text x="616.0" y="297.0" font-size="14" fill="#fff" text-anchor="start" font-weight="700" >D3</text>
+<circle cx="800" cy="292" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="800" cy="292" r="3.4" fill="#1f2937"/>
+<text x="784.0" y="297.0" font-size="14" fill="#fff" text-anchor="end" font-weight="700" >D10</text>
+<circle cx="600" cy="322" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="600" cy="322" r="3.4" fill="#1f2937"/>
+<text x="616.0" y="327.0" font-size="14" fill="#fff" text-anchor="start" font-weight="700" >D4</text>
+<circle cx="800" cy="322" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="800" cy="322" r="3.4" fill="#1f2937"/>
+<text x="784.0" y="327.0" font-size="14" fill="#fff" text-anchor="end" font-weight="700" >D9</text>
+<circle cx="600" cy="352" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="600" cy="352" r="3.4" fill="#1f2937"/>
+<text x="616.0" y="357.0" font-size="14" fill="#fff" text-anchor="start" font-weight="700" >D5</text>
+<circle cx="800" cy="352" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="800" cy="352" r="3.4" fill="#1f2937"/>
+<text x="784.0" y="357.0" font-size="14" fill="#fff" text-anchor="end" font-weight="700" >D8</text>
+<circle cx="600" cy="382" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="600" cy="382" r="3.4" fill="#1f2937"/>
+<text x="616.0" y="387.0" font-size="14" fill="#fff" text-anchor="start" font-weight="700" >D6</text>
+<circle cx="800" cy="382" r="8" fill="#e0b12a" stroke="#8a5a00"/><circle cx="800" cy="382" r="3.4" fill="#1f2937"/>
+<text x="784.0" y="387.0" font-size="14" fill="#fff" text-anchor="end" font-weight="700" >D7</text>
+<rect x="662" y="200" width="76" height="130" rx="5" fill="#cbd5e1" stroke="#94a3b8"/>
+<text x="700.0" y="258.0" font-size="12" fill="#334155" text-anchor="middle" font-weight="700" >ESP32</text>
+<text x="700.0" y="274.0" font-size="12" fill="#334155" text-anchor="middle" font-weight="700" >-S3</text>
+<circle cx="724" cy="216" r="6" fill="#facc15" stroke="#a16207"/>
+<text x="700.0" y="360.0" font-size="10.5" fill="#94a3b8" text-anchor="middle" font-weight="400" >U.FL ↑ antena</text>
+<text x="700.0" y="404.0" font-size="12" fill="#e2e8f0" text-anchor="middle" font-weight="700" >XIAO ESP32S3 (atas)</text>
+<rect x="180" y="560" width="220" height="150" rx="8" fill="#1d4ed8" stroke="#172554" stroke-width="2"/>
+<rect x="265" y="630" width="46" height="46" rx="3" fill="#111827"/>
+<text x="288.0" y="692.0" font-size="11" fill="#dbeafe" text-anchor="middle" font-weight="700" >MPU-6050</text>
+<circle cx="198" cy="690" r="8" fill="#fff" stroke="#93c5fd"/>
+<circle cx="382" cy="690" r="8" fill="#fff" stroke="#93c5fd"/>
+<text x="210.0" y="640.0" font-size="12" fill="#dbeafe" text-anchor="start" font-weight="700" >GY-521</text>
+<rect x="195.5" y="571" width="14" height="14" rx="2" fill="#e0b12a" stroke="#8a5a00"/><circle cx="202.5" cy="578" r="3.2" fill="#1f2937"/>
+<text x="202.5" y="604.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="700" >VCC</text>
+<rect x="220.5" y="571" width="14" height="14" rx="2" fill="#e0b12a" stroke="#8a5a00"/><circle cx="227.5" cy="578" r="3.2" fill="#1f2937"/>
+<text x="227.5" y="604.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="700" >GND</text>
+<rect x="245.5" y="571" width="14" height="14" rx="2" fill="#e0b12a" stroke="#8a5a00"/><circle cx="252.5" cy="578" r="3.2" fill="#1f2937"/>
+<text x="252.5" y="604.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="700" >SCL</text>
+<rect x="270.5" y="571" width="14" height="14" rx="2" fill="#e0b12a" stroke="#8a5a00"/><circle cx="277.5" cy="578" r="3.2" fill="#1f2937"/>
+<text x="277.5" y="604.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="700" >SDA</text>
+<rect x="295.5" y="571" width="14" height="14" rx="2" fill="#e0b12a" stroke="#8a5a00"/><circle cx="302.5" cy="578" r="3.2" fill="#1f2937"/>
+<text x="302.5" y="604.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="700" >XDA</text>
+<rect x="320.5" y="571" width="14" height="14" rx="2" fill="#e0b12a" stroke="#8a5a00"/><circle cx="327.5" cy="578" r="3.2" fill="#1f2937"/>
+<text x="327.5" y="604.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="700" >XCL</text>
+<rect x="345.5" y="571" width="14" height="14" rx="2" fill="#e0b12a" stroke="#8a5a00"/><circle cx="352.5" cy="578" r="3.2" fill="#1f2937"/>
+<text x="352.5" y="604.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="700" >AD0</text>
+<rect x="370.5" y="571" width="14" height="14" rx="2" fill="#e0b12a" stroke="#8a5a00"/><circle cx="377.5" cy="578" r="3.2" fill="#1f2937"/>
+<text x="377.5" y="604.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="700" >INT</text>
+<path d="M600.0 322.0 L552.0 322.0 Q540.0 322.0 540.0 334.0 L540.0 458.0 Q540.0 470.0 528.0 470.0 L289.5 470.0 Q277.5 470.0 277.5 482.0 L277.5 578.0" stroke="#ffffff" stroke-width="11" fill="none" stroke-linejoin="round"/>
+<path d="M600.0 322.0 L552.0 322.0 Q540.0 322.0 540.0 334.0 L540.0 458.0 Q540.0 470.0 528.0 470.0 L289.5 470.0 Q277.5 470.0 277.5 482.0 L277.5 578.0" stroke="#ec4899" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="600" cy="322" r="5.5" fill="#ec4899" stroke="#fff" stroke-width="1.5"/>
+<circle cx="277.5" cy="578" r="5.5" fill="#ec4899" stroke="#fff" stroke-width="1.5"/>
+<path d="M600.0 352.0 L577.0 352.0 Q565.0 352.0 565.0 364.0 L565.0 483.0 Q565.0 495.0 553.0 495.0 L264.5 495.0 Q252.5 495.0 252.5 507.0 L252.5 578.0" stroke="#ffffff" stroke-width="11" fill="none" stroke-linejoin="round"/>
+<path d="M600.0 352.0 L577.0 352.0 Q565.0 352.0 565.0 364.0 L565.0 483.0 Q565.0 495.0 553.0 495.0 L264.5 495.0 Q252.5 495.0 252.5 507.0 L252.5 578.0" stroke="#7c3aed" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="600" cy="352" r="5.5" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/>
+<circle cx="252.5" cy="578" r="5.5" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/>
+<line x1="202.5" y1="578" x2="202.5" y2="548" stroke="#f97316" stroke-width="5.5"/>
+<circle cx="202.5" cy="578" r="5.5" fill="#f97316" stroke="#fff" stroke-width="1.5"/>
+<line x1="227.5" y1="578" x2="227.5" y2="556" stroke="#111827" stroke-width="5.5"/>
+<circle cx="227.5" cy="578" r="5.5" fill="#111827" stroke="#fff" stroke-width="1.5"/>
+<circle cx="540.0" cy="396.0" r="15" fill="#fff" stroke="#ec4899" stroke-width="4"/>
+<text x="540.0" y="401.5" font-size="15" fill="#111827" text-anchor="middle" font-weight="800" >1</text>
+<circle cx="565.0" cy="423.5" r="15" fill="#fff" stroke="#7c3aed" stroke-width="4"/>
+<text x="565.0" y="429.0" font-size="15" fill="#111827" text-anchor="middle" font-weight="800" >2</text>
+<rect x="190.5" y="485.8" width="24" height="62.199999999999996" rx="7" fill="#f97316"/>
+<text x="202.5" y="521.4" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="700" transform="rotate(-90 202.5 516.9)">rel 3V3</text>
+<circle cx="202.5" cy="468.8" r="14" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<text x="202.5" y="473.8" font-size="14" fill="#111827" text-anchor="middle" font-weight="800" >3</text>
+<rect x="215.5" y="493.8" width="24" height="62.199999999999996" rx="7" fill="#111827"/>
+<text x="227.5" y="529.4" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="700" transform="rotate(-90 227.5 524.9)">rel GND</text>
+<circle cx="227.5" cy="476.8" r="14" fill="#fff" stroke="#111827" stroke-width="4"/>
+<text x="227.5" y="481.8" font-size="14" fill="#111827" text-anchor="middle" font-weight="800" >4</text>
+<path d="M296.5 612 l12 12 M308.5 612 l-12 12" stroke="#ef4444" stroke-width="3"/>
+<path d="M321.5 612 l12 12 M333.5 612 l-12 12" stroke="#ef4444" stroke-width="3"/>
+<path d="M346.5 612 l12 12 M358.5 612 l-12 12" stroke="#ef4444" stroke-width="3"/>
+<path d="M371.5 612 l12 12 M383.5 612 l-12 12" stroke="#ef4444" stroke-width="3"/>
+<rect x="36" y="735" width="928" height="82" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+<circle cx="64" cy="764" r="13" fill="#fff" stroke="#2563eb" stroke-width="4"/>
+<text x="64.0" y="769.0" font-size="13" fill="#111827" text-anchor="middle" font-weight="800" >1</text>
+<text x="86.0" y="769.0" font-size="14" fill="#111827" text-anchor="start" font-weight="400" >= nomor kabel di tabel</text>
+<rect x="270" y="752" width="62" height="24" rx="7" fill="#f97316"/>
+<text x="301.0" y="769.0" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="700" >rel 3V3</text>
+<text x="342.0" y="769.0" font-size="14" fill="#111827" text-anchor="start" font-weight="400" >= kabel pendek dari kaki ini ke rel tersebut di papan P1</text>
+<text x="64.0" y="799.0" font-size="14" fill="#b91c1c" text-anchor="start" font-weight="600" >✕ merah = pin dibiarkan kosong (AD0 kosong → alamat 0x68).</text>
+</svg>

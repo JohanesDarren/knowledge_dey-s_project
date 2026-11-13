@@ -1,0 +1,16 @@
+Testing Complain an Feedback + Rating Manual:
+
+Complain Feature:
+Learner Page:
+1. WhatsApp number must be using +62-821-1519-0863 that automatically direct to the app
+2. Email address must be using jagoai.business@gmail.com
+3. Don't use any unprofessional icon, keep using color pallete from design system, don't use too much color
+4. ticket must be has its only unique number/ID
+5. fix the UI, because it's not responsive with some monitor. it might not pressed because full of widgets
+
+
+Admin Page:
+1. give some filtering complain from urgent to normal or other choice
+2. add some delete button to delete chosen complains those resolved, and delete button only could be pressed when its done/resolved
+3. fix the UI, because it's not responsive with some monitor. it might not pressed because full of widgets
+4. make sure that every action that came from admin can seeded to user notification the replied

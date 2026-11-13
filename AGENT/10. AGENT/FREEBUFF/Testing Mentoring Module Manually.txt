@@ -1,0 +1,20 @@
+Testing Mentoring Module Manually:
+
+Learner Page:
+1. at catalog page, learner should gets some filter button to sort by mentor's speciality
+2. at catalog page, each mentor have a profile picture, at every card section make the picture bigger and right of card has their names, title, description, speciality, and fee
+3. at detail page, the card is too tiny, make it bigger like there is a gap between card and the sidebar, it might be closer so the profile biography doesn't look too big, because there is calendar card that has to looks wider, not longer too the bottom
+4. at detail page, mentor schedule couldn't be changed eventhough their schedule has done. so if mentor has done their session, just keep that blocked.
+5. at detail page, learner couldn't sets a session or books a session for blocked times/blocked days, so it might automatically decline the books when they're book it.
+6. at book's form, topic's focus doesn't only a choices but also learner can write their own topic, so give "other" choice then learner must write their ones
+7. at the last of book's form, learner doesn't directly continue to pay the session, but make them just book their session, so it'll just send the book message to mentor, then after mentor accepted session, system give a notification at learner page also give notification at first page at mentoring tab, then learner could finish to payment, after that tentor could sets the meeting's link.
+8. at book's form, the date can be booked just the currently date till 2 weeks after that date, so block the past date. also when learner setted the duration, make sure it doesn't crashes the blocked times, if it does system automatically declines it
+9. 
+
+
+
+Tentor Page:
+1. at mentoring tab, "atur ketersediaan slot" button cannot proceed, tho it goes to blank page, it must be direct to calendar tab, that mentor could sets their schedules for 2 weeks
+2. at mentoring tab, collected honor card must shows real-time revenue after leaner paid them.
+3. at calendar tab, tentor just can sets their schedule for today until 2 week again after today. so, if today is the 6th, then two weeks from now will be the 20th, and this page only shows that 2 weeks only to sets
+4. at calendar tab, tentor can blocked their schedule with the reason, after they click one time to block, it'll appears floatin one form to give a reason why they blocked it.
