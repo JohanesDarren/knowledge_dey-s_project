@@ -5,6 +5,25 @@
 
 ---
 
+## 2026-12-07 (Linux workstation — lindarren/omarchy)
+
+**Actions:**
+- Grabbed all Claude Code memories (~/.claude/CLAUDE.md global + AISemut project memory: OpenPost posting workflow, KONTEN SIAP POST folder flow, caption style, Threads/YouTube reconnect issues)
+- Signed the AIMOVE proposal PDF: stamped Darren's signature image onto page 10
+  (proposal + signed copy in `13. DOCS/AIMOVE/`, see projects/AIMOVE.md)
+- Synced this session's knowledge into knowledge_dey-s_project for cross-agent handoff (this file)
+
+**Workspace facts (this machine differs from the Windows D:\ map):**
+- Shared drive at `/run/media/lindarren/Shared/1. ASET JAGOAI/` — same numbered folders
+  (10. AGENT, 13. DOCS, 16. AISEMUT, ...), mounted from external drive
+- Hermes runs on Linux (omarchy, user lindarren); skills live in ~/.hermes/skills/,
+  Claude Code in ~/.claude/; daily standup (TorMonitor) + absen (SPBW) routines are
+  automated via browser_vault credentials
+
+**Open items:**
+- AIMOVE proposal awaits client response (valid 30 days from 2026-12-04)
+- AISemut: Threads posts often fail; YouTube needed reconnect (drafts #14–#21 pending, per Claude Code memory 2026-12-03)
+
 ## 2026-07-28 (Initial Setup)
 
 **Actions:**
