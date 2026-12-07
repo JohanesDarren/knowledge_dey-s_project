@@ -1,0 +1,1 @@
+- [AISemut posting workflow](aisemut-posting-workflow.md) — OpenPost scheduling, folder flow, captions; act without asking

@@ -12,6 +12,12 @@
 - Signed the AIMOVE proposal PDF: stamped Darren's signature image onto page 10
   (proposal + signed copy in `13. DOCS/AIMOVE/`, see projects/AIMOVE.md)
 - Synced this session's knowledge into knowledge_dey-s_project for cross-agent handoff (this file)
+- Extracted Windows-side Claude Code project memories (per-project CLAUDE.md files on the
+  shared drive) into CLAUDE-CODE/windows-projects/: content-marketing workspace rules,
+  MBG + personal porto (@AGENTS.md pointers), and a skills inventory (Remotion/motion kits)
+- Built a new CLAUDE-CODE agent core: INDEX.md, MEMORY.md (global CLAUDE.md), memory/
+  (AISemut posting workflow), CONVERSATION_HISTORY_LOG.md (session summaries; raw JSONL
+  transcripts stay on the Linux machine in ~/.claude/projects, ~42 MB, not mirrored)
 - Verified full mirror of Windows agent cores from the shared drive (`10. AGENT/`:
   ANTIGRAVITY 17, CLINE 16, FREEBUFF 35, HERMES 27, PI 6 md files) — all identical to this
   repo except CRLF line endings; no missing files, no newer content on the drive.

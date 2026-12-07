@@ -1,0 +1,76 @@
+# .claude/skills installed per project (Windows, on shared drive)
+
+## 16. AISEMUT/PRODUCE/.claude/skills
+- breakdown
+- caption-animation
+- claude-motion-design
+- countdown-video
+- graph
+- kinetic-reel
+- lower-thirds
+- map-route
+- minimalistic-graphics
+- motionclone
+- motion-design
+- painted-animation
+- remotion-best-practices
+- remotion-captions
+- remotion-create
+- remotion-docs
+- remotion-interactivity
+- remotion-license
+- remotion-maps
+- remotion-markup
+- remotion-motion-graphics
+- remotion-multimedia
+- remotion-render
+- remotion-saas
+- remotion-studio
+- remotion-upgrade
+- review-loop
+- short-form-video
+- sound-design
+- stick-figure
+- video-shotcraft
+- web-sims
+- zach-d-films
+
+## 18. CONTENT-MARKETING/.claude/skills
+- breakdown
+- caption-animation
+- claude-motion-design
+- countdown-video
+- graph
+- kinetic-reel
+- lower-thirds
+- map-route
+- minimalistic-graphics
+- motionclone
+- motion-design
+- painted-animation
+- remotion-best-practices
+- remotion-captions
+- remotion-create
+- remotion-docs
+- remotion-interactivity
+- remotion-license
+- remotion-maps
+- remotion-markup
+- remotion-motion-graphics
+- remotion-multimedia
+- remotion-render
+- remotion-saas
+- remotion-studio
+- remotion-upgrade
+- review-loop
+- short-form-video
+- sound-design
+- stick-figure
+- video-shotcraft
+- web-sims
+- zach-d-films
+
+## 2. VIBE CODED/Ai-Companions-apis-main/.claude/skills
+- frontend-design
+- momot-lottie
+- text-to-lottie
