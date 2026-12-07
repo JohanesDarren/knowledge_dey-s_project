@@ -12,6 +12,10 @@
 - Signed the AIMOVE proposal PDF: stamped Darren's signature image onto page 10
   (proposal + signed copy in `13. DOCS/AIMOVE/`, see projects/AIMOVE.md)
 - Synced this session's knowledge into knowledge_dey-s_project for cross-agent handoff (this file)
+- Verified full mirror of Windows agent cores from the shared drive (`10. AGENT/`:
+  ANTIGRAVITY 17, CLINE 16, FREEBUFF 35, HERMES 27, PI 6 md files) — all identical to this
+  repo except CRLF line endings; no missing files, no newer content on the drive.
+  Obsidian vault: none found on the shared drive (only the installer exe in Download/).
 
 **Workspace facts (this machine differs from the Windows D:\ map):**
 - Shared drive at `/run/media/lindarren/Shared/1. ASET JAGOAI/` — same numbered folders
